@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcf7219bab7fe46a1ad266029b2fee19, type: 3}
+  m_Name: Readme_Core
+  m_EditorClassIdentifier: Assembly-CSharp::Readme
+  icon: {fileID: 2800000, guid: 45d6df54b44644a7897a8f7b09641c73, type: 3}
+  title: Core - Building Blocks Foundation
+  sections:
+  - heading: Welcome to Core
+    text: The Core folder contains the foundational Building Blocks for creating single-player games. It includes the base player systems, movement, stats, interaction, and shared art/audio assets.
+    linkText: 
+    url: 
+    assetGuid:
+  - heading: "Single-player Scene"
+    text: Single-player test scene. GameManager spawns the [BB] CorePlayer prefab when Play mode starts.
+    linkText: "[BB] Core"
+    url: 
+    assetGuid: 5492879da6a8a4759a6862bcc1e31e6e
+  - heading: "Core Player Prefab"
+    text: The main player prefab spawned by GameManager with all core systems integrated.
+    linkText: "[BB] CorePlayer Prefab"
+    url: 
+    assetGuid: c4414f7e7a6b54c8aad22f8437ac1f41
+  loadedLayout: 0

@@ -16,7 +16,7 @@ The project is in early development. The repository currently contains modular g
 - Shared player movement, camera, animation, stats, interactions, audio, and HUD systems.
 - Shooter components for aiming, firing, reloading, weapon switching, and projectiles.
 - Modular weapon behavior, including hitscan, projectile, and shotgun shooting, plus single-shot, burst, and automatic firing mechanisms.
-- Networking components and multiplayer test scenes.
+- Single-player scene startup and local player lifecycle.
 - Platformer sample systems for movement abilities and environmental interactions.
 
 These are the systems present in the source tree, rather than a claim that the planned game content is complete.
@@ -29,9 +29,9 @@ These are the systems present in the source tree, rather than a claim that the p
 4. Allow Unity to import assets and restore the dependencies listed in `Packages/manifest.json`.
 5. Open `Assets/Shooter/TestScenes/[BB] Shooter.unity` to inspect the shooter foundation, then enter Play mode.
 
-Other test scenes are available in each module's `TestScenes` folder, including scenes named `MultiplayerSession`. Input bindings are defined by the project's Input System assets; inspect them in Unity when adjusting controls.
+Other test scenes are available in each module's `TestScenes` folder. Input bindings are defined by the project's Input System assets; inspect them in Unity when adjusting controls.
 
-The project uses C# and the Universal Render Pipeline (URP), with packages including Cinemachine, the Input System, Animation Rigging, and Netcode for GameObjects. Package versions are recorded in the package manifest and lockfile.
+The project uses C# and the Universal Render Pipeline (URP), with packages including Cinemachine, the Input System, Animation Rigging. Package versions are recorded in the package manifest and lockfile.
 
 ## Project hierarchy
 
@@ -48,7 +48,7 @@ nikke_tps/
 |   |   |   |-- Editor/            # Custom Unity inspectors and editor tools
 |   |   |   `-- Runtime/           # Components, framework, events, generated code
 |   |   |-- Settings/              # Module settings assets
-|   |   |-- TestScenes/            # Core and multiplayer test scenes
+|   |   |-- TestScenes/            # Core test scene
 |   |   `-- TextMesh Pro/          # TextMesh Pro resources
 |   |-- Shooter/                    # Shooting and weapon systems
 |   |   |-- Art/                    # Shooter visual assets
@@ -59,14 +59,14 @@ nikke_tps/
 |   |   |-- Scripts/
 |   |   |   |-- Editor/            # Weapon and projectile editor tools
 |   |   |   `-- Runtime/           # Aiming, weapons, projectiles, input, HUD, events
-|   |   `-- TestScenes/            # Shooter and multiplayer test scenes
+|   |   `-- TestScenes/            # Shooter test scene
 |   `-- Platformer/                 # Platformer sample gameplay and abilities
 |       |-- Audio/
 |       |-- Data/
 |       |-- GameEvents/
 |       |-- Prefabs/
 |       |-- Scripts/               # Movement abilities and interaction effects
-|       `-- TestScenes/            # Platformer and multiplayer test scenes
+|       `-- TestScenes/            # Platformer test scene
 |-- Packages/
 |   |-- manifest.json              # Unity package dependencies
 |   `-- packages-lock.json         # Resolved dependency versions

@@ -1,0 +1,18 @@
+{
+    "name": "Blocks.Gameplay.Core.Editor",
+    "rootNamespace": "Blocks.Gameplay.Core.Editor",
+    "references": [
+        "GUID:ef87a43ecdba048edb51f3a3e5f7c971"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
