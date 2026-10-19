@@ -121,3 +121,19 @@ to the player/weapon prefabs. The fitting scene is for placement, not firing tes
 The Rapi builder updates its generated assets when rerun. Save manual tuning in
 a separate prefab before rebuilding. Verify idle, walk/run, jump, aim, firing,
 reload, switching, elimination, and respawn in the Editor after generation.
+
+## Character toon shading
+
+Rapi's 36 shared character materials use `Nikke/URP/Character Toon`, defined in
+`Assets/Toon/Shader/NikkeCharacterToon.shader`. This is a separate URP shader;
+the bundled legacy UTS2 shaders require the Built-in pipeline and are unchanged.
+The shared materials are already referenced by the FBX importer and player prefab,
+so existing instances and newly generated Rapi examples pick up the toon shading.
+Base textures, tints, culling, and the existing premultiplied transparent material
+are preserved. Select a material to adjust First/Second Shade Tint, Light / Shade
+Step, Deep Shade Step, and Shade Feather. This shader provides two shade bands,
+main-light shadows, ambient lighting, additional lights, fog, and URP shadow/depth
+passes; it does not reproduce the full UTS2 feature set or its outlines.
+
+Run **Nikke > Validate Character Toon Materials** in the Unity editor to check
+material texture references and compile the shader passes.
