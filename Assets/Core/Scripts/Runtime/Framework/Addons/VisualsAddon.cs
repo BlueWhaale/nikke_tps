@@ -21,6 +21,8 @@ namespace Blocks.Gameplay.Core
     /// </summary>
     public class VisualsAddon : MonoBehaviour, IPlayerAddon
     {
+        public event System.Action AnimatorRebinding;
+        public event System.Action AnimatorRebound;
         #region Fields & Properties
 
         [Header("Component Dependencies")]
@@ -156,8 +158,10 @@ namespace Blocks.Gameplay.Core
                     // Rebind animator to synchronize with reset ragdoll pose
                     if (playerAnimator != null)
                     {
+                        AnimatorRebinding?.Invoke();
                         playerAnimator.enabled = true;
                         playerAnimator.Rebind();
+                        AnimatorRebound?.Invoke();
                         playerAnimator.Update(0f);
                     }
                 }

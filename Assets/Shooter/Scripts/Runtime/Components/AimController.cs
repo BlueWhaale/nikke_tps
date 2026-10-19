@@ -111,8 +111,28 @@ namespace Blocks.Gameplay.Shooter
 
         #region Unity Methods
 
+        private VisualsAddon m_Visuals;
+        private RigBuilder m_RigBuilder;
+
+        private void ClearRigBindings()
+        {
+            if (m_RigBuilder != null && m_RigBuilder.enabled) m_RigBuilder.Clear();
+        }
+
+        private void RebuildRigBindings()
+        {
+            if (m_RigBuilder != null && m_RigBuilder.enabled) m_RigBuilder.Build();
+        }
+
         private void Awake()
         {
+            m_RigBuilder = aimRig != null ? aimRig.GetComponentInParent<RigBuilder>() : null;
+            m_Visuals = GetComponent<VisualsAddon>();
+            if (m_Visuals != null)
+            {
+                m_Visuals.AnimatorRebinding += ClearRigBindings;
+                m_Visuals.AnimatorRebound += RebuildRigBindings;
+            }
             if (aimTransform == null)
             {
                 Debug.LogError("AimController: Aim Transform is not assigned!", this);
@@ -130,7 +150,7 @@ namespace Blocks.Gameplay.Shooter
                 if (rigBuilder != null && !rigBuilder.enabled)
                 {
                     rigBuilder.enabled = true;
-                    rigBuilder.Build();
+                    // OnEnable builds the graph; do not build it a second time.
                 }
             }
 
@@ -158,6 +178,11 @@ namespace Blocks.Gameplay.Shooter
 
         private void OnDestroy()
         {
+            if (m_Visuals != null)
+            {
+                m_Visuals.AnimatorRebinding -= ClearRigBindings;
+                m_Visuals.AnimatorRebound -= RebuildRigBindings;
+            }
 
             onWeaponChanged.UnregisterListener(HandleWeaponChanged);
             onAimingStateChanged.UnregisterListener(HandleAimingStateChanged);

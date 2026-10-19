@@ -21,6 +21,7 @@ namespace Blocks.Gameplay.Shooter
         [Header("Loadout Configuration")]
         [Tooltip("The weapon loadout configuration containing weapon prefabs and default weapon index.")]
         [SerializeField] private WeaponLoadout weaponLoadout;
+        public WeaponLoadout Loadout { get => weaponLoadout; set => weaponLoadout = value; }
 
         [Header("Listening to Events")]
         [Tooltip("Event raised when the primary action (fire) button is pressed.")]
@@ -141,6 +142,8 @@ namespace Blocks.Gameplay.Shooter
         #endregion
 
         #region Public Methods
+
+        public void RefreshWeaponAttachment() => UpdateWeaponAttachment();
 
         /// <summary>
         /// Checks if the specified weapon prefab is already in the spawned weapon list.
@@ -422,7 +425,17 @@ namespace Blocks.Gameplay.Shooter
                 return;
             }
 
-            // Select the appropriate attachment node based on aiming state
+            var hands = GetComponent<WeaponDrivenHands>();
+            var grips = m_CurrentAttachableWeapon.GetComponent<WeaponGripAnchors>();
+            if (m_IsAiming && hands != null && hands.enabled && hands.ShouldMount(grips))
+            {
+                m_CurrentAttachableWeapon.Attach(hands.stockAnchor);
+                grips.AlignStock();
+                hands.UpdateGripTargets(grips);
+                return;
+            }
+
+            // Weapons without grip anchors continue to use their original sockets.
             string targetNodeName = m_IsAiming ? weaponData.handAttachmentNodeName : weaponData.idleAttachmentNodeName;
 
             if (!string.IsNullOrEmpty(targetNodeName) && m_AttachmentNodes.TryGetValue(targetNodeName, out AttachmentNode targetNode))

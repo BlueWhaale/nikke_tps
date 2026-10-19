@@ -935,7 +935,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &138660415 stripped
 Transform:
@@ -1761,16 +1760,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 974611410}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 974611412}
@@ -1946,7 +1936,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!1001 &285537018
 PrefabInstance:
@@ -6403,7 +6392,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &929594699 stripped
 Transform:
@@ -6730,7 +6718,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!1001 &975587083
 PrefabInstance:
@@ -7231,7 +7218,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1040578473 stripped
 Transform:
@@ -7603,16 +7589,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1040480641}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1040480643}
@@ -8261,7 +8238,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1139513515 stripped
 Transform:
@@ -9868,7 +9844,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1372076213 stripped
 Transform:
@@ -10487,6 +10462,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2341912560403749330, guid: 51238ec1086bd4d9abf55bc190cdfd1a, type: 3}
+      propertyPath: playerPrefab
+      value: 
+      objectReference: {fileID: 7512121621939027133, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+    - target: {fileID: 2341912560403749330, guid: 51238ec1086bd4d9abf55bc190cdfd1a, type: 3}
       propertyPath: spawnPoints.Array.size
       value: 4
       objectReference: {fileID: 0}
@@ -10554,10 +10533,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2341912560403749330, guid: 51238ec1086bd4d9abf55bc190cdfd1a, type: 3}
-      propertyPath: playerPrefab
-      value: 
-      objectReference: {fileID: 4416926081852918481, guid: 2b93a04a4a84044e189f8cb194f89563, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11088,7 +11063,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1581859154 stripped
 Transform:
@@ -11237,16 +11211,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1765308812}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1765308814}
@@ -11319,7 +11284,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1590086164 stripped
 Transform:
@@ -11643,7 +11607,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1642585011 stripped
 Transform:
@@ -12639,16 +12602,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2016055004}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2016055006}
@@ -12978,7 +12932,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1772260757 stripped
 Transform:
@@ -13105,7 +13058,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1799400104 stripped
 Transform:
@@ -13252,7 +13204,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1807957405}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -13304,7 +13256,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -13372,16 +13324,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2062203475}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2062203477}
@@ -13564,7 +13507,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1848416664}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.7176471, b: 0.9843137, a: 1}
   m_Intensity: 1.99
@@ -13616,7 +13559,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -13926,7 +13869,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &1908000681 stripped
 Transform:
@@ -14644,7 +14586,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &2016565474 stripped
 Transform:
@@ -15004,7 +14945,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2058538797}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -15056,7 +14997,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -15131,7 +15072,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &2062785459 stripped
 Transform:
@@ -15588,7 +15528,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &2130128728 stripped
 Transform:
@@ -15773,7 +15712,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1488dbcbb15ff49ec8ace72cdb60faaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.PhysicsObjectHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   soundDefTargetHit: {fileID: 0}
 --- !u!4 &2147418860 stripped
 Transform:
@@ -15871,6 +15809,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1 &20167002701841417
@@ -16973,7 +16912,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1528935185090666960}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -17025,7 +16964,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -17609,7 +17548,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1347351867376031281}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -17661,7 +17600,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -17822,6 +17761,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1 &290042847987004826
@@ -17932,6 +17872,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &354954065066455838
@@ -20231,16 +20172,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1795866999}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1795867001}
@@ -20386,7 +20318,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8476156917591477412}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.6487184, g: 0.8208345, b: 0.9292453, a: 1}
   m_Intensity: 2.69
@@ -20438,7 +20370,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -20585,7 +20517,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4826389385298037270}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.7176471, b: 0.9843137, a: 1}
   m_Intensity: 4
@@ -20637,7 +20569,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -22132,7 +22064,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5484452236996217029}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -22184,7 +22116,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -23230,7 +23162,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6422327521016965470}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.9843137, g: 0.78431374, b: 0, a: 1}
   m_Intensity: 0.79
@@ -23282,7 +23214,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -23295,7 +23227,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 947148007236799158}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -23347,7 +23279,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -25141,7 +25073,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2061966837552787352}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.6487184, g: 0.8208345, b: 0.9292453, a: 1}
   m_Intensity: 3.69
@@ -25193,7 +25125,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -25546,6 +25478,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &1450227317771291834
@@ -26702,7 +26635,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4239432097332446307}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.9843137, g: 0.78431374, b: 0, a: 1}
   m_Intensity: 0.79
@@ -26754,7 +26687,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -28422,7 +28355,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1700966784763835628}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.9843137, g: 0.7829612, b: 0, a: 1}
   m_Intensity: 0.79
@@ -28474,7 +28407,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -29196,6 +29129,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &1908225831875109141
@@ -29289,6 +29223,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &1918425246010170177
@@ -30027,6 +29962,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!4 &2085964696124867918
@@ -31284,7 +31220,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2318121236205238718}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.9843137, g: 0.78431374, b: 0, a: 1}
   m_Intensity: 0.79
@@ -31336,7 +31272,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -31751,7 +31687,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5557350134088903424}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.6487184, g: 0.8208345, b: 0.9292453, a: 1}
   m_Intensity: 1.23
@@ -31803,7 +31739,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -32606,6 +32542,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!4 &2391829097311892781
@@ -32649,6 +32586,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &2398795806633646244
@@ -33796,6 +33734,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &2538160661274302962
@@ -34286,6 +34225,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &2592013879237727240
@@ -35273,16 +35213,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2712585898727436918}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2712585898727436919}
@@ -35334,7 +35265,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92a898df77f534d3181e499c7adb457b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.TargetPracticeHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   playableDirector: {fileID: 2712585898727436921}
   hitSound: {fileID: 11400000, guid: a33731067c5cbe348b2c7a9de06b59ca, type: 2}
   hitVfxPrefab: {fileID: 0}
@@ -36151,7 +36081,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2067306838803255514}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -36203,7 +36133,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -36484,16 +36414,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2893110311553617447}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2893110311553617448}
@@ -36545,7 +36466,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92a898df77f534d3181e499c7adb457b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.TargetPracticeHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   playableDirector: {fileID: 2893110311553617450}
   hitSound: {fileID: 11400000, guid: a33731067c5cbe348b2c7a9de06b59ca, type: 2}
   hitVfxPrefab: {fileID: 0}
@@ -37876,6 +37796,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!114 &3154495372132479900
@@ -38463,6 +38384,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!4 &3300069047339612753
@@ -38523,6 +38445,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &3321006815091047243
@@ -38681,6 +38604,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &3340528816514179139
@@ -39239,7 +39163,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5016070415533785047}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -39291,7 +39215,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -39511,7 +39435,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4256548965800982977}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -39563,7 +39487,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -39967,16 +39891,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2146346298}
-    - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2146346300}
@@ -40770,7 +40685,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8436363125629968746}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -40822,7 +40737,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -42199,6 +42114,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1 &3933314877136627343
@@ -42724,16 +42640,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1370683172}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1370683174}
@@ -44096,7 +44003,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5530622851436918426}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -44148,7 +44055,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -44810,16 +44717,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1640433200}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1640433202}
@@ -45385,16 +45283,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1136964941}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1136964943}
@@ -46392,6 +46281,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &4524178839576932415
@@ -46727,7 +46617,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 977811564572983156}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -46779,7 +46669,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -47134,6 +47024,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &4667657246713616031
@@ -48372,7 +48263,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 474652323827711927}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.604677, b: 0.9858491, a: 1}
   m_Intensity: 1.9
@@ -48424,7 +48315,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -49463,16 +49354,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 136142446}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 136142448}
@@ -50235,16 +50117,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 929298731}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 929298733}
@@ -51000,16 +50873,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 5341811070264121558}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5341811070264121559}
@@ -51061,7 +50925,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92a898df77f534d3181e499c7adb457b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.TargetPracticeHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   playableDirector: {fileID: 5341811070264121561}
   hitSound: {fileID: 11400000, guid: a33731067c5cbe348b2c7a9de06b59ca, type: 2}
   hitVfxPrefab: {fileID: 0}
@@ -51100,7 +50963,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4831208724647563721}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.7177678, b: 0.9843137, a: 1}
   m_Intensity: 7.5
@@ -51152,7 +51015,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -51588,7 +51451,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5448189946149416915}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -51640,7 +51503,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -52261,16 +52124,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1907756757}
-    - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6314398939382603430, guid: 8fd2acb29061b254fba624d4243b3886, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1907756759}
@@ -52633,6 +52487,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &5514184553397479852
@@ -54079,6 +53934,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &5671099552490444775
@@ -54740,6 +54596,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &5825138443953226260
@@ -55100,6 +54957,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!4 &5913528152494962100
@@ -55533,6 +55391,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &5951813793382171413
@@ -55785,7 +55644,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7354801447044816570}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 1
@@ -55837,7 +55696,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -55915,7 +55774,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6180859006297790212}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -55967,7 +55826,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -56098,6 +55957,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &6055785784154505678
@@ -56321,6 +56181,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!4 &6089097710722026388
@@ -57526,6 +57387,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &6279820722028844004
@@ -58334,6 +58196,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!108 &6400785398663720224
@@ -58344,7 +58207,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2914609583379625191}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.7177678, b: 0.9843137, a: 1}
   m_Intensity: 0.61
@@ -58396,7 +58259,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -58474,7 +58337,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 557176403513205693}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.6487184, g: 0.8208345, b: 0.9292453, a: 1}
   m_Intensity: 3.69
@@ -58526,7 +58389,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -59319,9 +59182,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 6493618221030009844}
     - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
       insertIndex: -1
@@ -59941,16 +59801,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7600177562065403824, guid: 6eca26b464691914291ceaef31a7c48d, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7600177562065403824, guid: 6eca26b464691914291ceaef31a7c48d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7600177562065403824, guid: 6eca26b464691914291ceaef31a7c48d, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1580656177}
-    - targetCorrespondingSourceObject: {fileID: 7600177562065403824, guid: 6eca26b464691914291ceaef31a7c48d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 7600177562065403824, guid: 6eca26b464691914291ceaef31a7c48d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1580656179}
@@ -59966,7 +59817,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3215981230400959720}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.7176471, b: 0.9843137, a: 1}
   m_Intensity: 1.99
@@ -60018,7 +59869,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -60545,6 +60396,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &6621475945757317815
@@ -60898,16 +60750,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 2129045556}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2129045558}
@@ -63099,7 +62942,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4450527807860697633}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -63151,7 +62994,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -63483,16 +63326,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 279914989}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 279914991}
@@ -63667,6 +63501,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &7001200628755567189
@@ -64512,9 +64347,6 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7095625823307405942}
@@ -65939,6 +65771,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &7349461872277692107
@@ -66354,6 +66187,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &7393516000923260811
@@ -66592,6 +66426,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &7431854538952053028
@@ -67615,9 +67450,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 7549316916755200334}
     - targetCorrespondingSourceObject: {fileID: 2700498946387898645, guid: 2694c455887f17547bb1a404bec95ef9, type: 3}
       insertIndex: -1
@@ -67763,7 +67595,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1255372452125284353}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.7176471, b: 0.9843137, a: 1}
   m_Intensity: 0.61
@@ -67815,7 +67647,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -67987,7 +67819,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3003054632650901358}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.7176471, b: 0.9843137, a: 1}
   m_Intensity: 3
@@ -68039,7 +67871,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -68330,6 +68162,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &7618639833377833769
@@ -68423,6 +68256,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &7637120629219741135
@@ -68873,16 +68707,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 7693873908693217930}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7693873908693217931}
@@ -68934,7 +68759,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92a898df77f534d3181e499c7adb457b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.TargetPracticeHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   playableDirector: {fileID: 7693873908693217933}
   hitSound: {fileID: 11400000, guid: a33731067c5cbe348b2c7a9de06b59ca, type: 2}
   hitVfxPrefab: {fileID: 0}
@@ -69600,6 +69424,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!4 &7859951162109144195
@@ -70543,6 +70368,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!108 &8046397612677890192
@@ -70553,7 +70379,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8934061838549629585}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -70605,7 +70431,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -71795,6 +71621,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &8223153322710276625
@@ -71935,7 +71762,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6144824027759956523}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -71987,7 +71814,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -72230,6 +72057,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &8272675985906467419
@@ -72298,16 +72126,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 8272675985906467424}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8272675985906467425}
@@ -72359,7 +72178,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92a898df77f534d3181e499c7adb457b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.TargetPracticeHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   playableDirector: {fileID: 8272675985906467427}
   hitSound: {fileID: 11400000, guid: a33731067c5cbe348b2c7a9de06b59ca, type: 2}
   hitVfxPrefab: {fileID: 0}
@@ -72456,16 +72274,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 8275767428450196295}
-    - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 7754460030112438642, guid: f468de31dbdd1424b9e2a9ebfa4f4bcb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8275767428450196296}
@@ -72517,7 +72326,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92a898df77f534d3181e499c7adb457b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.TargetPracticeHitProcessor
-  ShowTopMostFoldoutHeaderGroup: 1
   playableDirector: {fileID: 86180830}
   hitSound: {fileID: 11400000, guid: a33731067c5cbe348b2c7a9de06b59ca, type: 2}
   hitVfxPrefab: {fileID: 0}
@@ -73007,6 +72815,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1 &8375420541769185526
@@ -73051,6 +72860,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &8382438357518610981
@@ -73559,6 +73369,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &8465424111893085930
@@ -74350,16 +74161,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1586322279}
-    - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 6128387630379222150, guid: ccb8ae66a7f2a364a9c396984df424d8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1586322281}
@@ -74630,6 +74432,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &8682859989798901241
@@ -74788,6 +74591,7 @@ MonoBehaviour:
   m_Offset: {x: 0, y: 0, z: 0.5}
   m_Size: {x: 1, y: 1, z: 1}
   m_FadeFactor: 1
+  m_VisibleInScene: 1
   version: 1
   m_DecalLayerMask: 1
 --- !u!1001 &8721546926068731783
@@ -75624,7 +75428,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3859570194219563809}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0, g: 0.604677, b: 0.9858491, a: 1}
   m_Intensity: 1.9
@@ -75676,7 +75480,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -75823,6 +75627,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cded085d155cde949b60f67a11dbc3bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  version: 2
+  globalVolume: 0
   mode: 2
   size: {x: 47.800003, y: 16.000002, z: 37.000008}
   overrideRendererFilters: 0
@@ -75853,8 +75659,6 @@ MonoBehaviour:
     e33: 1
   cachedHashCode: -1296461665
   fillEmptySpaces: 0
-  version: 2
-  globalVolume: 0
 --- !u!1001 &8850202040926161304
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -76568,7 +76372,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8916848911303642437}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -76620,7 +76424,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -76985,7 +76789,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7718984443524802012}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.9843137, g: 0.78431374, b: 0, a: 1}
   m_Intensity: 0.79
@@ -77037,7 +76841,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -77398,7 +77202,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1264683841841392069}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.6117647, g: 0.78306574, b: 0.8745098, a: 1}
   m_Intensity: 4.54
@@ -77450,7 +77254,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -77731,7 +77535,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3387745771890575294}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.6487184, g: 0.8208345, b: 0.9292453, a: 1}
   m_Intensity: 2.3
@@ -77783,7 +77587,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1

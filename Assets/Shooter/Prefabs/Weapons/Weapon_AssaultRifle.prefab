@@ -1,5 +1,67 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1341782220073466115
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7392571738610999887}
+  m_Layer: 0
+  m_Name: RightHandGrip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7392571738610999887
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1341782220073466115}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.07026638, y: 0.70342016, z: 0.07022872, w: 0.7037974}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7330890734181812649}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1682321878361096201
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5412093395397093150}
+  m_Layer: 0
+  m_Name: StockContact
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5412093395397093150
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1682321878361096201}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.07026638, y: 0.70342016, z: 0.07022872, w: 0.7037974}
+  m_LocalPosition: {x: -0.1960522, y: -0.039541434, z: -0.00010511107}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7330890734181812649}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2411938607427158400
 GameObject:
   m_ObjectHideFlags: 0
@@ -48,6 +110,7 @@ GameObject:
   - component: {fileID: 4647857407002511820}
   - component: {fileID: 4770358315186992693}
   - component: {fileID: 2103164745006905613}
+  - component: {fileID: 5672291668387531499}
   m_Layer: 0
   m_Name: Weapon
   m_TagString: Untagged
@@ -71,6 +134,9 @@ Transform:
   - {fileID: 3892111678295099518}
   - {fileID: 1392978279787390460}
   - {fileID: 4349951601662398676}
+  - {fileID: 5412093395397093150}
+  - {fileID: 7392571738610999887}
+  - {fileID: 2922886823764816659}
   m_Father: {fileID: 7339433023181700788}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2487476175834536025
@@ -85,13 +151,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 580dc9578c1341ba9de2b44736c037a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  AutoDetach: -1
-  ComponentControllers:
-  - name: Weapon (Component Controller)
-    AutoTrigger: 3
-    EnableOnAttach: 1
-    ComponentController: {fileID: 928068339304058048}
-    HasInitialized: 1
 --- !u!114 &928068339304058048
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106,21 +165,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   StartEnabled: 0
   Components:
-  - name: geo_assaultRifle_grip_low (Mesh Renderer)
+  - Component: {fileID: 1973129291511169020}
     InvertEnabled: 0
     EnableDelay: 0
     DisableDelay: 0
-    Component: {fileID: 1973129291511169020}
-  - name: geo_assaultRifle_mainBody_low (Mesh Renderer)
+  - Component: {fileID: 8032065368213354155}
     InvertEnabled: 0
     EnableDelay: 0
     DisableDelay: 0
-    Component: {fileID: 8032065368213354155}
-  - name: geo_assaultRifle_trigger_low (Mesh Renderer)
+  - Component: {fileID: 7876336552097792873}
     InvertEnabled: 0
     EnableDelay: 0
     DisableDelay: 0
-    Component: {fileID: 7876336552097792873}
 --- !u!114 &3972305103719379625
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -212,6 +268,52 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   currentState: 0
+--- !u!114 &5672291668387531499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3794482621055577394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df4a4facc1f7e7e47b87d605cc2b326b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.WeaponGripAnchors
+  stockContact: {fileID: 5412093395397093150}
+  rightHandGrip: {fileID: 7392571738610999887}
+  leftHandGrip: {fileID: 2922886823764816659}
+--- !u!1 &5604018291906064811
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2922886823764816659}
+  m_Layer: 0
+  m_Name: LeftHandGrip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2922886823764816659
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5604018291906064811}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.07026638, y: 0.70342016, z: 0.07022872, w: 0.7037974}
+  m_LocalPosition: {x: 0.14703915, y: 0.029656075, z: 0.000078833305}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7330890734181812649}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8088137118841385260
 GameObject:
   m_ObjectHideFlags: 0

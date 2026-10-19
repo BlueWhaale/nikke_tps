@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1e99cf83911a9348a01f188287e4f78, type: 3}
+  m_Name: Character_Rapi
+  m_EditorClassIdentifier: Assembly-CSharp::Nikke.PlayableCharacter
+  displayName: Rapi
+  playerPrefab: {fileID: 7512121621939027133, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+  startingLoadout: {fileID: 11400000, guid: 3bdebe9f20c05054ebfcaad5bdd070e1, type: 2}
