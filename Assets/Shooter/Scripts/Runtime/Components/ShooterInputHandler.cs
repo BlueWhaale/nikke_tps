@@ -25,6 +25,9 @@ namespace Blocks.Gameplay.Shooter
         [SerializeField] private Core.GameEvent onPreviousWeaponPressed;
 
         private GameplayInputSystem_Actions m_InputActions;
+        private InputAction m_CrouchAction;
+
+        public bool IsCrouchHeld => isActiveAndEnabled && m_CrouchAction != null && m_CrouchAction.IsPressed();
 
         #endregion
 
@@ -33,6 +36,7 @@ namespace Blocks.Gameplay.Shooter
         private void Awake()
         {
             m_InputActions = new GameplayInputSystem_Actions();
+            m_CrouchAction = m_InputActions.asset.FindAction("Player/Crouch", throwIfNotFound: true);
         }
 
         private void Start()

@@ -19,6 +19,7 @@ namespace Blocks.Gameplay.Shooter
         [SerializeField] private CoreMovement coreMovement;
         [Tooltip("Reference to the AimController component for aiming state.")]
         [SerializeField] private AimController aimController;
+        private ShooterInputHandler m_InputHandler;
 
         [Header("Listening to Events")]
         [Tooltip("Event triggered when the primary action (shoot) is pressed.")]
@@ -54,6 +55,7 @@ namespace Blocks.Gameplay.Shooter
         private readonly int m_AnimIDIsSwitchingWeapon = Animator.StringToHash("IsSwitchingWeapon");
         private readonly int m_AnimIDStrafeX = Animator.StringToHash("StrafeX");
         private readonly int m_AnimIDStrafeY = Animator.StringToHash("StrafeY");
+        private readonly int m_AnimIDIsCrouching = Animator.StringToHash("IsCrouching");
 
         private IWeapon m_LastWeaponEquipped;
 
@@ -66,6 +68,7 @@ namespace Blocks.Gameplay.Shooter
             if (animator == null) animator = GetComponent<Animator>();
             if (coreMovement == null) coreMovement = GetComponentInParent<CoreMovement>();
             if (aimController == null) aimController = GetComponentInParent<AimController>();
+            m_InputHandler = GetComponentInParent<ShooterInputHandler>();
         }
 
         private void Start()
@@ -237,6 +240,7 @@ namespace Blocks.Gameplay.Shooter
             float verticalVelocity = coreMovement.VerticalVelocity;
 
             Animator.SetBool(m_AnimIDGrounded, isGrounded);
+            Animator.SetBool(m_AnimIDIsCrouching, m_InputHandler != null && m_InputHandler.IsCrouchHeld && isGrounded);
 
             // Use 0.1f threshold to distinguish between jumping (upward) and falling (downward)
             Animator.SetBool(m_AnimIDJump, !isGrounded && verticalVelocity > 0.1f);

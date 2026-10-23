@@ -18330,7 +18330,7 @@ MonoBehaviour:
   speedChangeRate: 15
   forceDecayRate: 5
   gravity: -15
-  jumpHeight: 2.7
+  jumpHeight: 1
   groundedOffset: -0.14
   groundedRadius: 0.28
   groundLayers:
@@ -18539,7 +18539,7 @@ MonoBehaviour:
   shooterHitProcessor: {fileID: 8671521255386484877}
   thirdPersonFreeLookCameraName: FreeLook
   thirdPersonAimCameraName: Aim
-  freeLookSensitivity: 1
+  freeLookSensitivity: 0.5
   aimSensitivity: 0.5
   onAimToggled: {fileID: 11400000, guid: 7980b19c34cba49e0ab89edafbc46cce, type: 2}
   onAimingStateChanged: {fileID: 11400000, guid: 1dc6e9c29e890454fbff5f80b1fbf777, type: 2}
