@@ -16,6 +16,7 @@ namespace Blocks.Gameplay.Core
         private float m_CurrentSpeed;
         private Vector3 m_CurrentVelocity;
         private bool m_WasSprinting;
+        private Vector3 m_SlideDirection;
 
         /// <summary>
         /// Gets the priority of the Walk ability. It is set to 0, the lowest priority, because it represents
@@ -63,13 +64,31 @@ namespace Blocks.Gameplay.Core
         {
             var modifier = new MovementModifier();
 
+            if (m_Motor.SlideRequestedThisFrame)
+            {
+                m_SlideDirection = m_CurrentVelocity.sqrMagnitude > 0f
+                    ? m_CurrentVelocity.normalized : m_Motor.transform.forward;
+            }
+            if (m_Motor.IsSliding)
+            {
+                // Preserve slide momentum even when movement input is released.
+                m_CurrentSpeed = Mathf.MoveTowards(m_CurrentSpeed, m_Motor.crouchSpeed,
+                    Mathf.Max(0.01f, m_Motor.slideDeceleration) * Time.deltaTime);
+                m_CurrentVelocity = m_SlideDirection * m_CurrentSpeed;
+                m_WasSprinting = false;
+                modifier.ArealVelocity = m_CurrentVelocity;
+                return modifier;
+            }
+
             // Determine if we should be using sprint speed
             // If we are grounded, we check the current sprint state
             // If we are in the air and conserving momentum, we use the state from when we left the ground
             bool useSprintSpeed = m_Motor.IsGrounded ? m_Motor.IsSprinting : (conserveMomentum && m_WasSprinting);
             
             // Determine the target speed based on whether the player is sprinting
-            float targetSpeed = useSprintSpeed ? m_Motor.sprintSpeed : m_Motor.moveSpeed;
+            float targetSpeed = m_Motor.IsCrouching
+                ? m_Motor.crouchSpeed
+                : (useSprintSpeed ? m_Motor.sprintSpeed : m_Motor.moveSpeed);
 
             // If grounded, update our sprint state memory
             if (m_Motor.IsGrounded)

@@ -56,6 +56,8 @@ namespace Blocks.Gameplay.Shooter
         private readonly int m_AnimIDStrafeX = Animator.StringToHash("StrafeX");
         private readonly int m_AnimIDStrafeY = Animator.StringToHash("StrafeY");
         private readonly int m_AnimIDIsCrouching = Animator.StringToHash("IsCrouching");
+        private readonly int m_AnimIDSlide = Animator.StringToHash("Slide");
+        private readonly int m_AnimIDIsSliding = Animator.StringToHash("IsSliding");
 
         private IWeapon m_LastWeaponEquipped;
 
@@ -87,7 +89,7 @@ namespace Blocks.Gameplay.Shooter
 
         }
 
-        private void Update()
+        private void LateUpdate()
         {
             if (!isActiveAndEnabled || coreMovement == null) return;
 
@@ -240,7 +242,12 @@ namespace Blocks.Gameplay.Shooter
             float verticalVelocity = coreMovement.VerticalVelocity;
 
             Animator.SetBool(m_AnimIDGrounded, isGrounded);
-            Animator.SetBool(m_AnimIDIsCrouching, m_InputHandler != null && m_InputHandler.IsCrouchHeld && isGrounded);
+            Animator.SetBool(m_AnimIDIsCrouching, coreMovement.IsCrouching);
+            Animator.SetBool(m_AnimIDIsSliding, coreMovement.IsSliding);
+            if (coreMovement.SlideRequestedThisFrame)
+            {
+                Animator.SetTrigger(m_AnimIDSlide);
+            }
 
             // Use 0.1f threshold to distinguish between jumping (upward) and falling (downward)
             Animator.SetBool(m_AnimIDJump, !isGrounded && verticalVelocity > 0.1f);

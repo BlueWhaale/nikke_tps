@@ -61,6 +61,10 @@ namespace Blocks.Gameplay.Core
         public MovementDirectionMode directionMode = MovementDirectionMode.CameraRelative;
         [Tooltip("Base movement speed.")]
         public float moveSpeed = 4.0f;
+        [Tooltip("Movement speed when crouching.")]
+        public float crouchSpeed = 1.5f;
+        [Tooltip("Speed lost per second while sliding. Lower values make slides last longer.")]
+        [Min(0.01f)] public float slideDeceleration = 3f;
         [Tooltip("Movement speed when sprinting.")]
         public float sprintSpeed = 6.0f;
         [Tooltip("How quickly the character rotates to the target direction. Lower values are faster.")]
@@ -153,7 +157,15 @@ namespace Blocks.Gameplay.Core
         /// <summary>
         /// Gets a value indicating whether the character is currently sprinting.
         /// </summary>
-        public bool IsSprinting { get; private set; }
+        public bool IsSprinting => m_SprintRequested && !IsCrouching;
+
+        /// <summary>
+        /// Gets whether crouch is held while grounded.
+        /// </summary>
+        public bool IsCrouching => IsGrounded && m_InputHandler != null && m_InputHandler.IsCrouchHeld;
+
+        public bool SlideRequestedThisFrame { get; private set; }
+        public bool IsSliding { get; private set; }
 
         /// <summary>
         /// Gets the target rotation on the Y-axis, usually driven by the camera.
@@ -192,6 +204,9 @@ namespace Blocks.Gameplay.Core
         public Transform RotationTransform => rotationTransform;
 
         private CharacterController m_CharacterController;
+        private CoreInputHandler m_InputHandler;
+        private bool m_SprintRequested;
+        private bool m_WasCrouchHeld;
         private List<IMovementAbility> m_Abilities = new List<IMovementAbility>();
         private float m_VerticalVelocity;
         private float m_RotationVelocity;
@@ -225,6 +240,7 @@ namespace Blocks.Gameplay.Core
         private void Awake()
         {
             m_CharacterController = GetComponent<CharacterController>();
+            m_InputHandler = GetComponent<CoreInputHandler>();
             m_InitialGravity = gravity;
 
             // Discover and initialize all movement abilities
@@ -241,6 +257,10 @@ namespace Blocks.Gameplay.Core
 
         private void Update()
         {
+            bool crouchHeld = m_InputHandler != null && m_InputHandler.IsCrouchHeld;
+            bool crouchPressed = crouchHeld && !m_WasCrouchHeld;
+            m_WasCrouchHeld = crouchHeld;
+            SlideRequestedThisFrame = false;
 
             // Update landing timer when grounded
             if (IsGrounded)
@@ -250,6 +270,7 @@ namespace Blocks.Gameplay.Core
 
             if (!isMovementEnabled)
             {
+                IsSliding = false;
                 // If movement is disabled, we still want to apply gravity and ground checks to prevent floating.
                 GroundedCheck();
                 if (m_VerticalVelocity < m_TerminalVelocity)
@@ -268,6 +289,11 @@ namespace Blocks.Gameplay.Core
             }
 
             GroundedCheck();
+            // Check before crouching decelerates movement. Match WalkAbility's speed snap tolerance.
+            SlideRequestedThisFrame = crouchPressed && IsGrounded && CurrentSpeed > 0f
+                && CurrentSpeed >= sprintSpeed - 0.1f;
+            if (SlideRequestedThisFrame) IsSliding = true;
+            else if (!IsCrouching || CurrentSpeed <= crouchSpeed + 0.1f) IsSliding = false;
             ProcessAbilities();
         }
 
@@ -293,7 +319,7 @@ namespace Blocks.Gameplay.Core
         /// Sets the sprinting state of the character.
         /// </summary>
         /// <param name="isSprinting">True to enable sprinting, false otherwise.</param>
-        public void SetSprintState(bool isSprinting) => IsSprinting = isSprinting;
+        public void SetSprintState(bool isSprinting) => m_SprintRequested = isSprinting;
 
         /// <summary>
         /// Sets the target rotation for the character, typically from the camera's horizontal angle.

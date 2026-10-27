@@ -18325,6 +18325,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   directionMode: 2
   moveSpeed: 3
+  crouchSpeed: 1.5
+  slideDeceleration: 3
   sprintSpeed: 6
   rotationSmoothTime: 0.1
   speedChangeRate: 15

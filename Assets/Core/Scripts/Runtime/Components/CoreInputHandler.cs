@@ -31,6 +31,8 @@ namespace Blocks.Gameplay.Core
 
         private GameplayInputSystem_Actions m_InputActions;
 
+        public bool IsCrouchHeld => isActiveAndEnabled && m_InputActions != null && m_InputActions.Player.Crouch.IsPressed();
+
         #endregion
 
         #region Unity Lifecycle
