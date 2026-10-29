@@ -243,13 +243,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3794482621055577394}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c9fdf5a4183094f96b143adafdd3c23f, type: 3}
+  m_Script: {fileID: 11500000, guid: edea0bd2750c14619b61f97ef3671c62, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shotsPerBurst: 3
-  timeBetweenShots: 0.03
-  cooldownAfterBurst: 0.01
-  allowContinuousBursts: 0
+  fireRate: 0.03
+  initialDelay: 0
 --- !u!114 &4647857407002511820
 MonoBehaviour:
   m_ObjectHideFlags: 0

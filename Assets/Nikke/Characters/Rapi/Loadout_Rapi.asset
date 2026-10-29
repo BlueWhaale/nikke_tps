@@ -14,8 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.WeaponLoadout
   weaponPrefabs:
   - {fileID: 8088137118841385260, guid: 517538b0fc21d3f4c97607b21e505040, type: 3}
-  - {fileID: 8088137118841385260, guid: 82c99bd2812ce4f0b94e9529cd0ffcd9, type: 3}
-  - {fileID: 8088137118841385260, guid: 0cb34d6f0260b4f3483b1a769306e143, type: 3}
-  - {fileID: 8088137118841385260, guid: 7e8d6ff5c031e43ca9b99f184d50cb00, type: 3}
-  - {fileID: 8088137118841385260, guid: 2f90610f40a074d3c876064a9b376b30, type: 3}
   defaultWeaponIndex: 0

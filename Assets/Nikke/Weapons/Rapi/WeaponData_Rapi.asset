@@ -27,7 +27,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 119
   minShootingDistance: 0.5
-  clipSize: 30
+  clipSize: 60
   reloadTime: 1
   minSpreadAngle: 0.1
   maxSpreadAngle: 0.6
