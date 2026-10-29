@@ -1,5 +1,5 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
-    <Style src="project://database/Assets/Blocks/Common/BlocksRuntimeTheme.tss?fileID=-4733365628477956816&amp;guid=2e74663645b63fe43ad48957a2398ce5&amp;type=3#BlocksRuntimeTheme"/>
+    <Style src="project://database/Assets/Core/Settings/DefaultRuntimeTheme.tss?fileID=-4733365628477956816&amp;guid=2e74663645b63fe43ad48957a2398ce5&amp;type=3#DefaultRuntimeTheme"/>
     <Style src="project://database/Assets/Platformer/Scripts/Framework/PlatformerHUD.uss?fileID=7433441132597879392&amp;guid=a68865070d54e4b37b8341395f5d32b6&amp;type=3#PlatformerHUD"/>
     <ui:VisualElement name="hud-root">
         <ui:VisualElement name="secondary-info-container">
