@@ -63,6 +63,13 @@ namespace Blocks.Gameplay.Core
         public float moveSpeed = 4.0f;
         [Tooltip("Movement speed when crouching.")]
         public float crouchSpeed = 1.5f;
+        [Header("Crouch Collision")]
+        [Tooltip("Crouched capsule height as a fraction of the model's standing height.")]
+        [Range(0.1f, 1f)] public float crouchHeightRatio = 0.65f;
+        [Tooltip("Sliding capsule height as a fraction of the model's standing height.")]
+        [Range(0.1f, 1f)] public float slideHeightRatio = 0.45f;
+        [Tooltip("Solid layers that prevent the capsule from expanding.")]
+        [SerializeField] private LayerMask stanceObstructionLayers = ~0;
         [Tooltip("Speed lost per second while sliding. Lower values make slides last longer.")]
         [Min(0.01f)] public float slideDeceleration = 3f;
         [Tooltip("Movement speed when sprinting.")]
@@ -162,7 +169,7 @@ namespace Blocks.Gameplay.Core
         /// <summary>
         /// Gets whether crouch is held while grounded.
         /// </summary>
-        public bool IsCrouching => IsGrounded && m_InputHandler != null && m_InputHandler.IsCrouchHeld;
+        public bool IsCrouching => m_StanceBlocked || (IsGrounded && m_InputHandler != null && m_InputHandler.IsCrouchHeld);
 
         public bool SlideRequestedThisFrame { get; private set; }
         public bool IsSliding { get; private set; }
@@ -207,6 +214,11 @@ namespace Blocks.Gameplay.Core
         private CoreInputHandler m_InputHandler;
         private bool m_SprintRequested;
         private bool m_WasCrouchHeld;
+        private float m_StandingHeight;
+        private float m_ModelHeight;
+        private Vector3 m_StandingCenter;
+        private bool m_StanceBlocked;
+        private readonly Collider[] m_StanceOverlaps = new Collider[32];
         private List<IMovementAbility> m_Abilities = new List<IMovementAbility>();
         private float m_VerticalVelocity;
         private float m_RotationVelocity;
@@ -241,6 +253,9 @@ namespace Blocks.Gameplay.Core
         {
             m_CharacterController = GetComponent<CharacterController>();
             m_InputHandler = GetComponent<CoreInputHandler>();
+            m_StandingHeight = m_CharacterController.height;
+            m_StandingCenter = m_CharacterController.center;
+            m_ModelHeight = m_StandingHeight;
             m_InitialGravity = gravity;
 
             // Discover and initialize all movement abilities
@@ -253,6 +268,29 @@ namespace Blocks.Gameplay.Core
 
             // Sort abilities by priority to ensure correct processing order
             m_Abilities.Sort((a, b) => b.Priority.CompareTo(a.Priority));
+        }
+
+        private void Start()
+        {
+            // Sample the model once so animation and weapon motion cannot resize the capsule.
+            var animator = GetComponentInChildren<Animator>();
+            if (animator == null) return;
+            float minY = float.PositiveInfinity;
+            float maxY = float.NegativeInfinity;
+            foreach (var renderer in animator.GetComponentsInChildren<SkinnedMeshRenderer>())
+            {
+                if (renderer.sharedMesh == null) continue;
+                Bounds bounds = renderer.localBounds;
+                for (int i = 0; i < 8; i++)
+                {
+                    Vector3 corner = bounds.center + Vector3.Scale(bounds.extents,
+                        new Vector3((i & 1) == 0 ? -1 : 1, (i & 2) == 0 ? -1 : 1, (i & 4) == 0 ? -1 : 1));
+                    float y = transform.InverseTransformPoint(renderer.transform.TransformPoint(corner)).y;
+                    minY = Mathf.Min(minY, y);
+                    maxY = Mathf.Max(maxY, y);
+                }
+            }
+            if (maxY > minY) m_ModelHeight = maxY - minY;
         }
 
         private void Update()
@@ -273,6 +311,7 @@ namespace Blocks.Gameplay.Core
                 IsSliding = false;
                 // If movement is disabled, we still want to apply gravity and ground checks to prevent floating.
                 GroundedCheck();
+                UpdateStanceCapsule();
                 if (m_VerticalVelocity < m_TerminalVelocity)
                 {
                     m_VerticalVelocity += gravity * Time.deltaTime;
@@ -294,7 +333,49 @@ namespace Blocks.Gameplay.Core
                 && CurrentSpeed >= sprintSpeed - 0.1f;
             if (SlideRequestedThisFrame) IsSliding = true;
             else if (!IsCrouching || CurrentSpeed <= crouchSpeed + 0.1f) IsSliding = false;
+            UpdateStanceCapsule();
             ProcessAbilities();
+        }
+
+        private void UpdateStanceCapsule()
+        {
+            bool crouchRequested = IsGrounded && m_InputHandler != null && m_InputHandler.IsCrouchHeld;
+            float desiredHeight = IsSliding ? m_ModelHeight * slideHeightRatio
+                : crouchRequested ? m_ModelHeight * crouchHeightRatio : m_StandingHeight;
+            desiredHeight = Mathf.Clamp(desiredHeight, m_CharacterController.radius * 2f, m_StandingHeight);
+            m_StanceBlocked = false;
+            if (desiredHeight > m_CharacterController.height && !CanExpandCapsule(desiredHeight))
+            {
+                m_StanceBlocked = true;
+                JumpRequested = false;
+                return;
+            }
+
+            // Keep the capsule's bottom fixed at the feet for every stance.
+            m_CharacterController.height = desiredHeight;
+            m_CharacterController.center = m_StandingCenter
+                + Vector3.up * ((desiredHeight - m_StandingHeight) * 0.5f);
+        }
+
+        private bool CanExpandCapsule(float height)
+        {
+            Vector3 scale = transform.lossyScale;
+            float radius = m_CharacterController.radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.z));
+            float worldHeight = Mathf.Max(height * Mathf.Abs(scale.y), radius * 2f);
+            Vector3 center = transform.TransformPoint(m_StandingCenter
+                + Vector3.up * ((height - m_StandingHeight) * 0.5f));
+            Vector3 extent = transform.up * (worldHeight * 0.5f - radius);
+            // Leave a skin-width margin so touching the ground does not prevent standing.
+            float queryRadius = Mathf.Max(0.001f, radius - m_CharacterController.skinWidth * Mathf.Abs(scale.y));
+            int count = Physics.OverlapCapsuleNonAlloc(center - extent, center + extent, queryRadius,
+                m_StanceOverlaps, stanceObstructionLayers, QueryTriggerInteraction.Ignore);
+            if (count == m_StanceOverlaps.Length) return false;
+            for (int i = 0; i < count; i++)
+            {
+                Collider obstacle = m_StanceOverlaps[i];
+                if (obstacle != m_CharacterController && !obstacle.transform.IsChildOf(transform)) return false;
+            }
+            return true;
         }
 
         private void LateUpdate()

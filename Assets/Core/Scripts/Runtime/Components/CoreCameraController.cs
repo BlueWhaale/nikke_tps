@@ -20,6 +20,12 @@ namespace Blocks.Gameplay.Core
         [Tooltip("The name of the camera mode to activate on spawn.")]
         [SerializeField] private string initialModeName = "FreeLook";
 
+        [Header("Crouch Aim Settings")]
+        [Tooltip("How far to lower the camera and aim origin while crouching.")]
+        [Min(0f)] [SerializeField] private float crouchAimHeightOffset = 0.6f;
+        [Tooltip("Speed in units per second for changing between standing and crouched aim height.")]
+        [Min(0.01f)] [SerializeField] private float crouchAimTransitionSpeed = 4f;
+
         [Header("Default Look Settings")]
         [Tooltip("Whether to process look input from the input handler.")]
         [SerializeField] private bool enableLookInput = true;
@@ -55,6 +61,8 @@ namespace Blocks.Gameplay.Core
 
         // Runtime references.
         private CinemachineBrain m_CinemachineBrain;
+        private CoreMovement m_Movement;
+        private float m_CurrentCrouchAimOffset;
         private readonly List<CoreCameraMode> m_RegisteredCameraModes = new List<CoreCameraMode>();
         // Tracks which camera modes were instantiated by this controller and should be destroyed on despawn.
         private readonly HashSet<CoreCameraMode> m_InstantiatedCameraModes = new HashSet<CoreCameraMode>();
@@ -67,6 +75,7 @@ namespace Blocks.Gameplay.Core
         {
             m_LookSensitivity = defaultLookSensitivity;
             m_VerticalLookLimit = defaultVerticalLookLimit;
+            m_Movement = GetComponent<CoreMovement>();
 
             if (lookTarget == null)
             {
@@ -118,6 +127,8 @@ namespace Blocks.Gameplay.Core
 
         private void LateUpdate()
         {
+            UpdateCrouchAimHeight();
+
             // We update the camera rotation in LateUpdate to ensure all character movement for the frame has been processed.
             // This prevents visual jitter.
             if (lookTarget != null && enableLookInput)
@@ -126,6 +137,28 @@ namespace Blocks.Gameplay.Core
                 Quaternion verticalRotation = Quaternion.Euler(m_CurrentVerticalLookAngle, 0f, 0f);
                 lookTarget.rotation = horizontalRotation * verticalRotation;
             }
+        }
+
+        private void OnDisable()
+        {
+            if (lookTarget != null && lookTarget != transform)
+            {
+                lookTarget.localPosition += Vector3.up * m_CurrentCrouchAimOffset;
+            }
+            m_CurrentCrouchAimOffset = 0f;
+        }
+
+        private void UpdateCrouchAimHeight()
+        {
+            // Never move the player root when no separate camera target is assigned.
+            if (lookTarget == null || lookTarget == transform) return;
+
+            float targetOffset = m_Movement != null && m_Movement.IsCrouching
+                ? crouchAimHeightOffset : 0f;
+            float nextOffset = Mathf.MoveTowards(m_CurrentCrouchAimOffset, targetOffset,
+                crouchAimTransitionSpeed * Time.deltaTime);
+            lookTarget.localPosition += Vector3.up * (m_CurrentCrouchAimOffset - nextOffset);
+            m_CurrentCrouchAimOffset = nextOffset;
         }
 
         #endregion
