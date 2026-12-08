@@ -135,6 +135,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2939759500899346532}
+  - component: {fileID: 4302211691370832746}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_4"
   m_TagString: Untagged
@@ -158,6 +159,27 @@ Transform:
   - {fileID: 5869160169126779921}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4302211691370832746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 63312119370280385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &76059027160001206
 GameObject:
   m_ObjectHideFlags: 0
@@ -235,6 +257,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 488048323115778348}
+  - component: {fileID: 1943425652825965316}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_3_end"
   m_TagString: Untagged
@@ -257,6 +280,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8224755030787398064}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1943425652825965316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 118974869020514348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &132814071341694036
 GameObject:
   m_ObjectHideFlags: 0
@@ -487,6 +531,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8559882298278453261}
+  - component: {fileID: 7016374414559142888}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_5"
   m_TagString: Untagged
@@ -510,6 +555,27 @@ Transform:
   - {fileID: 153485306889410707}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7016374414559142888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 281752410690123849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &327925079231885643
 GameObject:
   m_ObjectHideFlags: 0
@@ -551,6 +617,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9186517676957593205}
+  - component: {fileID: 3300606125948236719}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_1"
   m_TagString: Untagged
@@ -574,6 +641,27 @@ Transform:
   - {fileID: 8746448308784328186}
   m_Father: {fileID: 5425030622133892225}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3300606125948236719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329003881400352738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &332600588631401780
 GameObject:
   m_ObjectHideFlags: 0
@@ -646,6 +734,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7810827037807797258}
+  - component: {fileID: 3903165586304844871}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_5"
   m_TagString: Untagged
@@ -669,6 +758,27 @@ Transform:
   - {fileID: 7330835814346741852}
   m_Father: {fileID: 2516440998200097579}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3903165586304844871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 369560560561618910}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &385394502127298694
 GameObject:
   m_ObjectHideFlags: 0
@@ -710,6 +820,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2005629133240860265}
+  - component: {fileID: 3679255218588649994}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_0"
   m_TagString: Untagged
@@ -733,6 +844,27 @@ Transform:
   - {fileID: 3750341190377295407}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3679255218588649994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 389878938169142666}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &390729858374068317
 GameObject:
   m_ObjectHideFlags: 0
@@ -881,6 +1013,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1917093052014555109}
+  - component: {fileID: 4425110277438030593}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_7"
   m_TagString: Untagged
@@ -904,6 +1037,27 @@ Transform:
   - {fileID: 5613545557689090799}
   m_Father: {fileID: 3231813838559179214}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4425110277438030593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 488290186800573997}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &493728481176913597
 GameObject:
   m_ObjectHideFlags: 0
@@ -1203,6 +1357,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3383692417334790460}
+  - component: {fileID: 2109249647659915903}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_6"
   m_TagString: Untagged
@@ -1226,6 +1381,27 @@ Transform:
   - {fileID: 3410402888825419300}
   m_Father: {fileID: 3640531428441880036}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2109249647659915903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 617229078789645709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &620036656341312730
 GameObject:
   m_ObjectHideFlags: 0
@@ -1425,6 +1601,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5669894939134622024}
+  - component: {fileID: 6159032279102342620}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_1"
   m_TagString: Untagged
@@ -1448,6 +1625,27 @@ Transform:
   - {fileID: 1827878619543497393}
   m_Father: {fileID: 1399309021148599584}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6159032279102342620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 656660442676740557}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &662868092515885294
 GameObject:
   m_ObjectHideFlags: 0
@@ -1457,6 +1655,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2389558367408762113}
+  - component: {fileID: 8692316752450450740}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_3"
   m_TagString: Untagged
@@ -1480,6 +1679,27 @@ Transform:
   - {fileID: 2424342800468333054}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8692316752450450740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 662868092515885294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &681882469489417552
 GameObject:
   m_ObjectHideFlags: 0
@@ -2406,6 +2626,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5613545557689090799}
+  - component: {fileID: 520799074246899326}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_7"
   m_TagString: Untagged
@@ -2429,6 +2650,27 @@ Transform:
   - {fileID: 1202311808759713912}
   m_Father: {fileID: 1917093052014555109}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &520799074246899326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030995646603062582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1039090314073809446
 GameObject:
   m_ObjectHideFlags: 0
@@ -2502,6 +2744,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5590635451004894069}
+  - component: {fileID: 8550148073676135789}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_2"
   m_TagString: Untagged
@@ -2525,6 +2768,27 @@ Transform:
   - {fileID: 2974828953583562979}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8550148073676135789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1069479587721352946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1076902456949784248
 GameObject:
   m_ObjectHideFlags: 0
@@ -2630,6 +2894,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3913455467191838368}
+  - component: {fileID: 4282815205766652635}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_0"
   m_TagString: Untagged
@@ -2653,6 +2918,27 @@ Transform:
   - {fileID: 2018831798034600788}
   m_Father: {fileID: 1581247352393868225}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4282815205766652635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1095094454414888897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1181925898626400983
 GameObject:
   m_ObjectHideFlags: 0
@@ -2662,6 +2948,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3818136749542069369}
+  - component: {fileID: 4543971368479425411}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_4"
   m_TagString: Untagged
@@ -2685,6 +2972,27 @@ Transform:
   - {fileID: 574778003401403158}
   m_Father: {fileID: 806345076730953810}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4543971368479425411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1181925898626400983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1234843285833920376
 GameObject:
   m_ObjectHideFlags: 0
@@ -2821,6 +3129,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6682237154078318745}
+  - component: {fileID: 8284804887850276235}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_0"
   m_TagString: Untagged
@@ -2844,6 +3153,27 @@ Transform:
   - {fileID: 536363911195058685}
   m_Father: {fileID: 944124742384816175}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8284804887850276235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281382619234764429}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1282230930067486259
 GameObject:
   m_ObjectHideFlags: 0
@@ -2933,6 +3263,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3731199208772758603}
+  - component: {fileID: 2737040248380886176}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_4"
   m_TagString: Untagged
@@ -2956,6 +3287,27 @@ Transform:
   - {fileID: 2078957170152942444}
   m_Father: {fileID: 3812212281447403738}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2737040248380886176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1284808004792732987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1294408765355402695
 GameObject:
   m_ObjectHideFlags: 0
@@ -3493,6 +3845,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2097018575529021937}
+  - component: {fileID: 2973190692992447263}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_6"
   m_TagString: Untagged
@@ -3516,6 +3869,27 @@ Transform:
   - {fileID: 2692557191499660604}
   m_Father: {fileID: 7906913009915175544}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2973190692992447263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1521142338034948558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1521251787508108246
 GameObject:
   m_ObjectHideFlags: 0
@@ -3721,6 +4095,8 @@ GameObject:
   - component: {fileID: 8205641952945802517}
   - component: {fileID: 2374374244973099348}
   - component: {fileID: 5204422395540731567}
+  - component: {fileID: 2446392350699654954}
+  - component: {fileID: 4735747244677449655}
   m_Layer: 0
   m_Name: rapi
   m_TagString: Untagged
@@ -4030,6 +4406,261 @@ AudioLowPassFilter:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &2446392350699654954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598737013152998356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97a39af5b64ede64e86b92b5bf94a0e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UniHumanoid::UniHumanoid.Humanoid
+  m_Hips: {fileID: 8392390821815367861}
+  m_LeftUpperLeg: {fileID: 8472646645806178026}
+  m_RightUpperLeg: {fileID: 312566558216219472}
+  m_LeftLowerLeg: {fileID: 5996937151137905619}
+  m_RightLowerLeg: {fileID: 3582691248807232953}
+  m_LeftFoot: {fileID: 1323081821527130643}
+  m_RightFoot: {fileID: 852290430459137775}
+  m_LeftToes: {fileID: 8904514351211185060}
+  m_RightToes: {fileID: 4366486856906202595}
+  m_Spine: {fileID: 3925584255445847023}
+  m_Chest: {fileID: 2428817962150345467}
+  m_UpperChest: {fileID: 0}
+  m_Neck: {fileID: 7282595829897543924}
+  m_Head: {fileID: 3790911121592859795}
+  m_LeftEye: {fileID: 3684848338408476864}
+  m_RightEye: {fileID: 2347879456249096628}
+  m_Jaw: {fileID: 2534701698223194854}
+  m_LeftShoulder: {fileID: 5159952215249030614}
+  m_RightShoulder: {fileID: 9103331693418548447}
+  m_LeftUpperArm: {fileID: 3349623050651337488}
+  m_RightUpperArm: {fileID: 6098172651258703281}
+  m_LeftLowerArm: {fileID: 8685816185878316061}
+  m_RightLowerArm: {fileID: 3896343832109339807}
+  m_LeftHand: {fileID: 6515784338147494153}
+  m_RightHand: {fileID: 4162045944507004265}
+  m_LeftThumbProximal: {fileID: 774892383347222240}
+  m_LeftThumbIntermediate: {fileID: 1037124510818175541}
+  m_LeftThumbDistal: {fileID: 8127419546732573578}
+  m_LeftIndexProximal: {fileID: 6424474290637858386}
+  m_LeftIndexIntermediate: {fileID: 599460016449878299}
+  m_LeftIndexDistal: {fileID: 6216721019787793062}
+  m_LeftMiddleProximal: {fileID: 7815342237120791758}
+  m_LeftMiddleIntermediate: {fileID: 7163348981593386021}
+  m_LeftMiddleDistal: {fileID: 6090662801930947005}
+  m_LeftRingProximal: {fileID: 3750814453589257801}
+  m_LeftRingIntermediate: {fileID: 7607891486535952226}
+  m_LeftRingDistal: {fileID: 9194267458775002028}
+  m_LeftLittleProximal: {fileID: 8394647435622089549}
+  m_LeftLittleIntermediate: {fileID: 4398959359752584892}
+  m_LeftLittleDistal: {fileID: 7127558974456984736}
+  m_RightThumbProximal: {fileID: 5566231775559109221}
+  m_RightThumbIntermediate: {fileID: 4749802227248736207}
+  m_RightThumbDistal: {fileID: 7130541536439840113}
+  m_RightIndexProximal: {fileID: 4639663679742796209}
+  m_RightIndexIntermediate: {fileID: 686801892255673927}
+  m_RightIndexDistal: {fileID: 535172362441839569}
+  m_RightMiddleProximal: {fileID: 1960265626731502891}
+  m_RightMiddleIntermediate: {fileID: 2361922484453994186}
+  m_RightMiddleDistal: {fileID: 5016714081210483111}
+  m_RightRingProximal: {fileID: 7298224536640230637}
+  m_RightRingIntermediate: {fileID: 4261816112142132441}
+  m_RightRingDistal: {fileID: 1016336743589994388}
+  m_RightLittleProximal: {fileID: 1044814087428799326}
+  m_RightLittleIntermediate: {fileID: 3441451618590436910}
+  m_RightLittleDistal: {fileID: 6522397311072687980}
+--- !u!114 &4735747244677449655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598737013152998356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfba4ccd3f854e64f868ce83553071a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.Vrm10Instance
+  Vrm: {fileID: 11400000, guid: 4bdb90a5296a7b148ad1add72f01dd24, type: 2}
+  SpringBone:
+    ColliderGroups: []
+    Springs:
+    - Name: backhair0
+      ColliderGroups: []
+      Joints:
+      - {fileID: 3679255218588649994}
+      - {fileID: 2517515421157272529}
+      - {fileID: 2547445239389434697}
+      - {fileID: 6977402446522376806}
+      - {fileID: 6231949093312937555}
+      - {fileID: 6384287589507410331}
+      - {fileID: 606793537737570937}
+      - {fileID: 6956103425701329998}
+      - {fileID: 4282815205766652635}
+      - {fileID: 3072740303784178768}
+      - {fileID: 8201359873053457281}
+      - {fileID: 1899662149731169734}
+      - {fileID: 8284804887850276235}
+      - {fileID: 7545783553900896253}
+      - {fileID: 299869971386615589}
+      Center: {fileID: 0}
+    - Name: backhair1
+      ColliderGroups: []
+      Joints:
+      - {fileID: 6579664702065853964}
+      - {fileID: 6159032279102342620}
+      - {fileID: 8266237959010632796}
+      - {fileID: 644605318247844984}
+      - {fileID: 7537109894687590383}
+      - {fileID: 706324262911806753}
+      - {fileID: 7074330207193145986}
+      - {fileID: 7840539777139235295}
+      - {fileID: 7898556558220981332}
+      - {fileID: 8558701270720403667}
+      - {fileID: 3790163970949691807}
+      - {fileID: 3035352212384073361}
+      - {fileID: 3300606125948236719}
+      - {fileID: 1707188380867331936}
+      - {fileID: 6019304149209964270}
+      Center: {fileID: 0}
+    - Name: backhair2
+      ColliderGroups: []
+      Joints:
+      - {fileID: 8550148073676135789}
+      - {fileID: 4683941377046762429}
+      - {fileID: 1183883566858163969}
+      - {fileID: 2799566366280162330}
+      - {fileID: 8984207339593808050}
+      - {fileID: 7937789360418407118}
+      - {fileID: 8627468195210751345}
+      - {fileID: 6164734807878482664}
+      - {fileID: 7416268304015812339}
+      - {fileID: 153281320130000986}
+      - {fileID: 6114458315213795687}
+      - {fileID: 2765809489375990381}
+      - {fileID: 2426283693346873905}
+      - {fileID: 3863721051725686647}
+      - {fileID: 2430485847316983532}
+      Center: {fileID: 0}
+    - Name: backhair3
+      ColliderGroups: []
+      Joints:
+      - {fileID: 8692316752450450740}
+      - {fileID: 2819684345564109823}
+      - {fileID: 7369903733056054348}
+      - {fileID: 9085149469995681936}
+      - {fileID: 1526955261228187798}
+      - {fileID: 1503209322059337129}
+      - {fileID: 1434824225743952083}
+      - {fileID: 8501647395892341264}
+      - {fileID: 1321709066526569661}
+      - {fileID: 338319564727664758}
+      - {fileID: 3164811251864829324}
+      - {fileID: 6569603296670399367}
+      - {fileID: 7711182995902645093}
+      - {fileID: 4664586080158048704}
+      - {fileID: 1943425652825965316}
+      Center: {fileID: 0}
+    - Name: backhair4
+      ColliderGroups: []
+      Joints:
+      - {fileID: 4302211691370832746}
+      - {fileID: 7308112315622310948}
+      - {fileID: 5209997491799171277}
+      - {fileID: 5405761122223128633}
+      - {fileID: 2547380127602281428}
+      - {fileID: 6773896153804889752}
+      - {fileID: 8908327815777114488}
+      - {fileID: 7586054547251990469}
+      - {fileID: 8757369203026759988}
+      - {fileID: 1184078606644431831}
+      - {fileID: 2737040248380886176}
+      - {fileID: 6463243255226008941}
+      - {fileID: 5688643750564159403}
+      - {fileID: 4543971368479425411}
+      - {fileID: 2996533077422584427}
+      Center: {fileID: 0}
+    - Name: backhair5
+      ColliderGroups: []
+      Joints:
+      - {fileID: 7016374414559142888}
+      - {fileID: 678524819498469782}
+      - {fileID: 7918438177543733094}
+      - {fileID: 4683841583969720853}
+      - {fileID: 3903165586304844871}
+      - {fileID: 8985123481581295810}
+      - {fileID: 7369452429595932035}
+      - {fileID: 9179548098033923066}
+      - {fileID: 6272555210363140277}
+      - {fileID: 2770803594599385959}
+      - {fileID: 7888677439570675359}
+      - {fileID: 7858017566964749410}
+      - {fileID: 5279023742698172630}
+      - {fileID: 7430968507832244094}
+      - {fileID: 8721508250556230780}
+      Center: {fileID: 0}
+    - Name: backhair6
+      ColliderGroups: []
+      Joints:
+      - {fileID: 8871799326151758081}
+      - {fileID: 5244203092649790085}
+      - {fileID: 1100243614438316556}
+      - {fileID: 2124987847141570936}
+      - {fileID: 2109249647659915903}
+      - {fileID: 7034997940054822639}
+      - {fileID: 5592688551744660405}
+      - {fileID: 2973190692992447263}
+      - {fileID: 7328010035238054533}
+      - {fileID: 759228883846336480}
+      - {fileID: 4843484009984852330}
+      - {fileID: 5923066907092451281}
+      - {fileID: 2147380579443580992}
+      - {fileID: 4509800755711480976}
+      - {fileID: 5114508879056111237}
+      Center: {fileID: 0}
+    - Name: backhair7
+      ColliderGroups: []
+      Joints:
+      - {fileID: 5088787554337313030}
+      - {fileID: 2652086061220379786}
+      - {fileID: 1613754639957261024}
+      - {fileID: 5837139741173281645}
+      - {fileID: 3999847746701467967}
+      - {fileID: 4425110277438030593}
+      - {fileID: 520799074246899326}
+      - {fileID: 6879546022702500237}
+      - {fileID: 6174817520726991455}
+      - {fileID: 6652161624850202086}
+      - {fileID: 1341747581589293255}
+      - {fileID: 6887181842628950076}
+      - {fileID: 383712038841815245}
+      - {fileID: 406704720019096985}
+      - {fileID: 2394148737042183685}
+      Center: {fileID: 0}
+    - Name: belt
+      ColliderGroups: []
+      Joints:
+      - {fileID: 5760141184510278671}
+      - {fileID: 1603580217922142503}
+      - {fileID: 4428718444059764006}
+      - {fileID: 1913140442537772258}
+      - {fileID: 7533671244592334821}
+      - {fileID: 596861617246203205}
+      - {fileID: 852723545642150523}
+      - {fileID: 3912647414918921169}
+      - {fileID: 2395511806235326565}
+      - {fileID: 7734658602411126924}
+      - {fileID: 163000375947378119}
+      - {fileID: 2388451205006711055}
+      Center: {fileID: 0}
+  UpdateType: 2
+  DrawLookAtGizmo: 1
+  LookAtTarget: {fileID: 0}
+  LookAtTargetType: 0
 --- !u!1 &1611483598817753578
 GameObject:
   m_ObjectHideFlags: 0
@@ -4324,6 +4955,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1202311808759713912}
+  - component: {fileID: 6879546022702500237}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_7"
   m_TagString: Untagged
@@ -4347,6 +4979,27 @@ Transform:
   - {fileID: 1638502861280854420}
   m_Father: {fileID: 5613545557689090799}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6879546022702500237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1736522068392990198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1738561050061550529
 GameObject:
   m_ObjectHideFlags: 0
@@ -4356,6 +5009,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3611469797515110620}
+  - component: {fileID: 8984207339593808050}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_2"
   m_TagString: Untagged
@@ -4379,6 +5033,27 @@ Transform:
   - {fileID: 818779493359553635}
   m_Father: {fileID: 1963322855134860065}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8984207339593808050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1738561050061550529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1746951179358774406
 GameObject:
   m_ObjectHideFlags: 0
@@ -4709,6 +5384,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7876028256048354887}
+  - component: {fileID: 2547380127602281428}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_4"
   m_TagString: Untagged
@@ -4732,6 +5408,27 @@ Transform:
   - {fileID: 4074691533479841444}
   m_Father: {fileID: 4343030119667961617}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2547380127602281428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1832388438197781033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1843448745974848012
 GameObject:
   m_ObjectHideFlags: 0
@@ -4804,6 +5501,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3026495524488740445}
+  - component: {fileID: 6977402446522376806}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_0"
   m_TagString: Untagged
@@ -4827,6 +5525,27 @@ Transform:
   - {fileID: 3946730468817636832}
   m_Father: {fileID: 4454242551904404131}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6977402446522376806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893122495202459993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1896864838015797559
 GameObject:
   m_ObjectHideFlags: 0
@@ -4868,6 +5587,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2045524003434660412}
+  - component: {fileID: 6272555210363140277}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_5"
   m_TagString: Untagged
@@ -4891,6 +5611,27 @@ Transform:
   - {fileID: 4488590294976895744}
   m_Father: {fileID: 497368842870401375}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6272555210363140277
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1923803398925734562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1934047414084035478
 GameObject:
   m_ObjectHideFlags: 0
@@ -4900,6 +5641,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6776869472611339295}
+  - component: {fileID: 7711182995902645093}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_3"
   m_TagString: Untagged
@@ -4923,6 +5665,27 @@ Transform:
   - {fileID: 8224755030787398064}
   m_Father: {fileID: 4378815594768152520}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7711182995902645093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1934047414084035478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1950080611127407816
 GameObject:
   m_ObjectHideFlags: 0
@@ -5027,6 +5790,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1483714379271329431}
+  - component: {fileID: 8501647395892341264}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_3"
   m_TagString: Untagged
@@ -5050,6 +5814,27 @@ Transform:
   - {fileID: 2581217483462252195}
   m_Father: {fileID: 935464131862128334}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8501647395892341264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1986581364488970169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &1987583261230896180
 GameObject:
   m_ObjectHideFlags: 0
@@ -5184,6 +5969,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1638502861280854420}
+  - component: {fileID: 6174817520726991455}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_7"
   m_TagString: Untagged
@@ -5207,6 +5993,27 @@ Transform:
   - {fileID: 4320098245736653692}
   m_Father: {fileID: 1202311808759713912}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6174817520726991455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2037317565020694684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2067283649241718381
 GameObject:
   m_ObjectHideFlags: 0
@@ -5595,6 +6402,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7397085964299300495}
+  - component: {fileID: 8757369203026759988}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_4"
   m_TagString: Untagged
@@ -5618,6 +6426,27 @@ Transform:
   - {fileID: 3812212281447403738}
   m_Father: {fileID: 2210644488807562257}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8757369203026759988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2151299686021013386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2153093496071530608
 GameObject:
   m_ObjectHideFlags: 0
@@ -5691,6 +6520,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1963322855134860065}
+  - component: {fileID: 2799566366280162330}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_2"
   m_TagString: Untagged
@@ -5714,6 +6544,27 @@ Transform:
   - {fileID: 3611469797515110620}
   m_Father: {fileID: 4449258578308541542}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2799566366280162330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2180087222848651951}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2197542833147186966
 GameObject:
   m_ObjectHideFlags: 0
@@ -5849,6 +6700,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5146238201777166930}
+  - component: {fileID: 7369903733056054348}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_3"
   m_TagString: Untagged
@@ -5872,6 +6724,27 @@ Transform:
   - {fileID: 629189430849205435}
   m_Father: {fileID: 2424342800468333054}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7369903733056054348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2223248465637329207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2244499760408540036
 GameObject:
   m_ObjectHideFlags: 0
@@ -6106,6 +6979,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 629189430849205435}
+  - component: {fileID: 9085149469995681936}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_3"
   m_TagString: Untagged
@@ -6129,6 +7003,27 @@ Transform:
   - {fileID: 5411509559795104049}
   m_Father: {fileID: 5146238201777166930}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9085149469995681936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2372359780156887805}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2400570593606405840
 GameObject:
   m_ObjectHideFlags: 0
@@ -6327,6 +7222,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9004649370636441858}
+  - component: {fileID: 596861617246203205}
   m_Layer: 0
   m_Name: "\u639B\u5E36_5_1.R"
   m_TagString: Untagged
@@ -6350,6 +7246,27 @@ Transform:
   - {fileID: 240542778774597571}
   m_Father: {fileID: 1371329320520128809}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &596861617246203205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2442716003316763599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2453260568341611921
 GameObject:
   m_ObjectHideFlags: 0
@@ -6487,6 +7404,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3939890295013963880}
+  - component: {fileID: 7369452429595932035}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_5"
   m_TagString: Untagged
@@ -6510,6 +7428,27 @@ Transform:
   - {fileID: 497368842870401375}
   m_Father: {fileID: 7330835814346741852}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7369452429595932035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2515215795931640262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2520086892622220032
 GameObject:
   m_ObjectHideFlags: 0
@@ -6679,6 +7618,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 806345076730953810}
+  - component: {fileID: 5688643750564159403}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_4"
   m_TagString: Untagged
@@ -6702,6 +7642,27 @@ Transform:
   - {fileID: 3818136749542069369}
   m_Father: {fileID: 2078957170152942444}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5688643750564159403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2612523417445744812}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2639073863114358322
 GameObject:
   m_ObjectHideFlags: 0
@@ -6711,6 +7672,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8126219240219965473}
+  - component: {fileID: 3863721051725686647}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_2"
   m_TagString: Untagged
@@ -6734,6 +7696,27 @@ Transform:
   - {fileID: 1356150858210211342}
   m_Father: {fileID: 3841279227999089789}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3863721051725686647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2639073863114358322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2648744437449641585
 GameObject:
   m_ObjectHideFlags: 0
@@ -6743,6 +7726,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2667965462102041516}
+  - component: {fileID: 1341747581589293255}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_7"
   m_TagString: Untagged
@@ -6766,6 +7750,27 @@ Transform:
   - {fileID: 136357824765228075}
   m_Father: {fileID: 4320098245736653692}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1341747581589293255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2648744437449641585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2653554732052037938
 GameObject:
   m_ObjectHideFlags: 0
@@ -7003,6 +8008,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2424342800468333054}
+  - component: {fileID: 2819684345564109823}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_3"
   m_TagString: Untagged
@@ -7026,6 +8032,27 @@ Transform:
   - {fileID: 5146238201777166930}
   m_Father: {fileID: 2389558367408762113}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2819684345564109823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2702735580335345982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2722908672782009746
 GameObject:
   m_ObjectHideFlags: 0
@@ -7380,6 +8407,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3087292944734168357}
+  - component: {fileID: 6384287589507410331}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_0"
   m_TagString: Untagged
@@ -7403,6 +8431,27 @@ Transform:
   - {fileID: 1643149511863232055}
   m_Father: {fileID: 3946730468817636832}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6384287589507410331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2920471124503709432}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &2934777189723297473
 GameObject:
   m_ObjectHideFlags: 0
@@ -7603,6 +8652,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 796975614933928473}
+  - component: {fileID: 759228883846336480}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_6"
   m_TagString: Untagged
@@ -7626,6 +8676,27 @@ Transform:
   - {fileID: 4107118678968378985}
   m_Father: {fileID: 2692557191499660604}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &759228883846336480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3031929415208218957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3034742982567037154
 GameObject:
   m_ObjectHideFlags: 0
@@ -7827,6 +8898,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8746448308784328186}
+  - component: {fileID: 1707188380867331936}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_1"
   m_TagString: Untagged
@@ -7850,6 +8922,27 @@ Transform:
   - {fileID: 3775753640413370533}
   m_Father: {fileID: 9186517676957593205}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1707188380867331936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3147913418644811947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3158728831876314777
 GameObject:
   m_ObjectHideFlags: 0
@@ -7986,6 +9079,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7330835814346741852}
+  - component: {fileID: 8985123481581295810}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_5"
   m_TagString: Untagged
@@ -8009,6 +9103,27 @@ Transform:
   - {fileID: 3939890295013963880}
   m_Father: {fileID: 7810827037807797258}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8985123481581295810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3180758005135635160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3191198186619060269
 GameObject:
   m_ObjectHideFlags: 0
@@ -8082,6 +9197,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 935464131862128334}
+  - component: {fileID: 1434824225743952083}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_3"
   m_TagString: Untagged
@@ -8105,6 +9221,27 @@ Transform:
   - {fileID: 1483714379271329431}
   m_Father: {fileID: 6124551584913232552}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1434824225743952083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3227688479431250464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3233957022715298584
 GameObject:
   m_ObjectHideFlags: 0
@@ -8267,6 +9404,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4803212356616417425}
+  - component: {fileID: 299869971386615589}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_0_end"
   m_TagString: Untagged
@@ -8289,6 +9427,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 536363911195058685}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &299869971386615589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3282622039314396584}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3288846387125336840
 GameObject:
   m_ObjectHideFlags: 0
@@ -8362,6 +9521,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8454186311742950999}
+  - component: {fileID: 2388451205006711055}
   m_Layer: 0
   m_Name: "\u639B\u5E36_10_1.R_end"
   m_TagString: Untagged
@@ -8384,6 +9544,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 4038387547902901086}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2388451205006711055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3299635649436006587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3311619940642222096
 GameObject:
   m_ObjectHideFlags: 0
@@ -8638,6 +9819,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3369676970511050322}
+  - component: {fileID: 644605318247844984}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_1"
   m_TagString: Untagged
@@ -8661,6 +9843,27 @@ Transform:
   - {fileID: 2208218960590376001}
   m_Father: {fileID: 1827878619543497393}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &644605318247844984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3409791790663332631}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3427711984117564335
 GameObject:
   m_ObjectHideFlags: 0
@@ -8734,6 +9937,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9133083894681737083}
+  - component: {fileID: 706324262911806753}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_1"
   m_TagString: Untagged
@@ -8757,6 +9961,27 @@ Transform:
   - {fileID: 2128140122050331567}
   m_Father: {fileID: 2208218960590376001}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &706324262911806753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3440244856590856085}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3443314535717571885
 GameObject:
   m_ObjectHideFlags: 0
@@ -9051,6 +10276,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5295145409307280874}
+  - component: {fileID: 1100243614438316556}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_6"
   m_TagString: Untagged
@@ -9074,6 +10300,27 @@ Transform:
   - {fileID: 3640531428441880036}
   m_Father: {fileID: 4707163328314944977}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1100243614438316556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3565729422643769212}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3599895576469651460
 GameObject:
   m_ObjectHideFlags: 0
@@ -9114,6 +10361,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7120250908031660995}
+  - component: {fileID: 7898556558220981332}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_1"
   m_TagString: Untagged
@@ -9137,6 +10385,27 @@ Transform:
   - {fileID: 6616336874892147911}
   m_Father: {fileID: 4838609750826765918}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7898556558220981332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3604023924402937047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3604481142171287196
 GameObject:
   m_ObjectHideFlags: 0
@@ -9178,6 +10447,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3640531428441880036}
+  - component: {fileID: 2124987847141570936}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_6"
   m_TagString: Untagged
@@ -9201,6 +10471,27 @@ Transform:
   - {fileID: 3383692417334790460}
   m_Father: {fileID: 5295145409307280874}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2124987847141570936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3621001522281972808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3621866648900347101
 GameObject:
   m_ObjectHideFlags: 0
@@ -9306,6 +10597,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4449258578308541542}
+  - component: {fileID: 1183883566858163969}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_2"
   m_TagString: Untagged
@@ -9329,6 +10621,27 @@ Transform:
   - {fileID: 1963322855134860065}
   m_Father: {fileID: 2974828953583562979}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1183883566858163969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3708583615834349013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3711958551680184246
 GameObject:
   m_ObjectHideFlags: 0
@@ -9560,6 +10873,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2348736428837556694}
+  - component: {fileID: 7918438177543733094}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_5"
   m_TagString: Untagged
@@ -9583,6 +10897,27 @@ Transform:
   - {fileID: 2516440998200097579}
   m_Father: {fileID: 153485306889410707}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7918438177543733094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3834178814043344274}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3837502713166463270
 GameObject:
   m_ObjectHideFlags: 0
@@ -9910,6 +11245,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6273076024430687465}
+  - component: {fileID: 5279023742698172630}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_5"
   m_TagString: Untagged
@@ -9933,6 +11269,27 @@ Transform:
   - {fileID: 5732710929448470931}
   m_Father: {fileID: 8615561390329575014}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5279023742698172630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3938256916061808994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &3939358596658401079
 GameObject:
   m_ObjectHideFlags: 0
@@ -10038,6 +11395,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1371329320520128809}
+  - component: {fileID: 7533671244592334821}
   m_Layer: 0
   m_Name: "\u639B\u5E36_4_1.R"
   m_TagString: Untagged
@@ -10061,6 +11419,27 @@ Transform:
   - {fileID: 9004649370636441858}
   m_Father: {fileID: 3573409273774932499}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7533671244592334821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4006432881680135734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4018855021844700434
 GameObject:
   m_ObjectHideFlags: 0
@@ -10610,6 +11989,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2534065509760431171}
+  - component: {fileID: 2394148737042183685}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_7_end"
   m_TagString: Untagged
@@ -10632,6 +12012,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 7150359228098529875}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2394148737042183685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4266203488125787231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4274923505018057848
 GameObject:
   m_ObjectHideFlags: 0
@@ -10736,6 +12137,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3573409273774932499}
+  - component: {fileID: 1913140442537772258}
   m_Layer: 0
   m_Name: "\u639B\u5E36_3_1.R"
   m_TagString: Untagged
@@ -10759,6 +12161,27 @@ Transform:
   - {fileID: 1371329320520128809}
   m_Father: {fileID: 7887676668409173923}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1913140442537772258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4312646102575273569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4318361087071572646
 GameObject:
   m_ObjectHideFlags: 0
@@ -10958,6 +12381,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4038387547902901086}
+  - component: {fileID: 163000375947378119}
   m_Layer: 0
   m_Name: "\u639B\u5E36_10_1.R"
   m_TagString: Untagged
@@ -10981,6 +12405,27 @@ Transform:
   - {fileID: 8454186311742950999}
   m_Father: {fileID: 7685116356690707902}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &163000375947378119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4368905095368830472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4374127639588882140
 GameObject:
   m_ObjectHideFlags: 0
@@ -10990,6 +12435,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4074691533479841444}
+  - component: {fileID: 6773896153804889752}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_4"
   m_TagString: Untagged
@@ -11013,6 +12459,27 @@ Transform:
   - {fileID: 6491194076477116886}
   m_Father: {fileID: 7876028256048354887}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6773896153804889752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4374127639588882140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4394351350546768929
 GameObject:
   m_ObjectHideFlags: 0
@@ -11054,6 +12521,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3775753640413370533}
+  - component: {fileID: 6019304149209964270}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_1_end"
   m_TagString: Untagged
@@ -11076,6 +12544,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8746448308784328186}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6019304149209964270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4398434912528554269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4402534822459757181
 GameObject:
   m_ObjectHideFlags: 0
@@ -11148,6 +12637,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5736025765485867151}
+  - component: {fileID: 2652086061220379786}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_7"
   m_TagString: Untagged
@@ -11171,6 +12661,27 @@ Transform:
   - {fileID: 1519208705584077793}
   m_Father: {fileID: 5403094900423672468}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2652086061220379786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4424012083126303459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4429699699638448973
 GameObject:
   m_ObjectHideFlags: 0
@@ -11180,6 +12691,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5544150185144622530}
+  - component: {fileID: 2765809489375990381}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_2"
   m_TagString: Untagged
@@ -11203,6 +12715,27 @@ Transform:
   - {fileID: 3841279227999089789}
   m_Father: {fileID: 405720609623871347}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2765809489375990381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4429699699638448973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4439908664165887431
 GameObject:
   m_ObjectHideFlags: 0
@@ -11275,6 +12808,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4343030119667961617}
+  - component: {fileID: 5405761122223128633}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_4"
   m_TagString: Untagged
@@ -11298,6 +12832,27 @@ Transform:
   - {fileID: 7876028256048354887}
   m_Father: {fileID: 7652517409034576266}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5405761122223128633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4468010574053473395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4479750914572263322
 GameObject:
   m_ObjectHideFlags: 0
@@ -11307,6 +12862,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3117047141018422533}
+  - component: {fileID: 8871799326151758081}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_6"
   m_TagString: Untagged
@@ -11330,6 +12886,27 @@ Transform:
   - {fileID: 4707163328314944977}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8871799326151758081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4479750914572263322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4479899846644868044
 GameObject:
   m_ObjectHideFlags: 0
@@ -11434,6 +13011,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9174873359151303415}
+  - component: {fileID: 3164811251864829324}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_3"
   m_TagString: Untagged
@@ -11457,6 +13035,27 @@ Transform:
   - {fileID: 4378815594768152520}
   m_Father: {fileID: 3491365924676838636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3164811251864829324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4506462314628184051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4517783865928647516
 GameObject:
   m_ObjectHideFlags: 0
@@ -11688,6 +13287,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4707163328314944977}
+  - component: {fileID: 5244203092649790085}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_6"
   m_TagString: Untagged
@@ -11711,6 +13311,27 @@ Transform:
   - {fileID: 5295145409307280874}
   m_Father: {fileID: 3117047141018422533}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5244203092649790085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4642730357277896305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4650383803046678062
 GameObject:
   m_ObjectHideFlags: 0
@@ -12190,6 +13811,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 405720609623871347}
+  - component: {fileID: 6114458315213795687}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_2"
   m_TagString: Untagged
@@ -12213,6 +13835,27 @@ Transform:
   - {fileID: 5544150185144622530}
   m_Father: {fileID: 8642204965410998955}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6114458315213795687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4889224627697417286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4891715025991713896
 GameObject:
   m_ObjectHideFlags: 0
@@ -12413,6 +14056,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 240542778774597571}
+  - component: {fileID: 852723545642150523}
   m_Layer: 0
   m_Name: "\u639B\u5E36_6_1.R"
   m_TagString: Untagged
@@ -12436,6 +14080,27 @@ Transform:
   - {fileID: 8276711265786440612}
   m_Father: {fileID: 9004649370636441858}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &852723545642150523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4928436537712720987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4939235136861602748
 GameObject:
   m_ObjectHideFlags: 0
@@ -12445,6 +14110,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1399309021148599584}
+  - component: {fileID: 6579664702065853964}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_1"
   m_TagString: Untagged
@@ -12468,6 +14134,27 @@ Transform:
   - {fileID: 5669894939134622024}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6579664702065853964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4939235136861602748}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &4949579021062754220
 GameObject:
   m_ObjectHideFlags: 0
@@ -12681,6 +14368,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2692557191499660604}
+  - component: {fileID: 7328010035238054533}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_6"
   m_TagString: Untagged
@@ -12704,6 +14392,27 @@ Transform:
   - {fileID: 796975614933928473}
   m_Father: {fileID: 2097018575529021937}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7328010035238054533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5031341205889250422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5033752023783663459
 GameObject:
   m_ObjectHideFlags: 0
@@ -12745,6 +14454,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1586873480195899486}
+  - component: {fileID: 1603580217922142503}
   m_Layer: 0
   m_Name: "\u639B\u5E36_1_1.R"
   m_TagString: Untagged
@@ -12768,6 +14478,27 @@ Transform:
   - {fileID: 7887676668409173923}
   m_Father: {fileID: 852757433762600677}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1603580217922142503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5059987923855072789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5128521928242514875
 GameObject:
   m_ObjectHideFlags: 0
@@ -12905,6 +14636,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4378815594768152520}
+  - component: {fileID: 6569603296670399367}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_3"
   m_TagString: Untagged
@@ -12928,6 +14660,27 @@ Transform:
   - {fileID: 6776869472611339295}
   m_Father: {fileID: 9174873359151303415}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6569603296670399367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5211134676380445430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5245645939629473828
 GameObject:
   m_ObjectHideFlags: 0
@@ -12999,6 +14752,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7887676668409173923}
+  - component: {fileID: 4428718444059764006}
   m_Layer: 0
   m_Name: "\u639B\u5E36_2_1.R"
   m_TagString: Untagged
@@ -13022,6 +14776,27 @@ Transform:
   - {fileID: 3573409273774932499}
   m_Father: {fileID: 1586873480195899486}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4428718444059764006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5272088031780700775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5277777749380982558
 GameObject:
   m_ObjectHideFlags: 0
@@ -13063,6 +14838,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3750341190377295407}
+  - component: {fileID: 2517515421157272529}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_0"
   m_TagString: Untagged
@@ -13086,6 +14862,27 @@ Transform:
   - {fileID: 4454242551904404131}
   m_Father: {fileID: 2005629133240860265}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2517515421157272529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5286400787713794846}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5292175706800461238
 GameObject:
   m_ObjectHideFlags: 0
@@ -13126,6 +14923,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 574937081790759874}
+  - component: {fileID: 5923066907092451281}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_6"
   m_TagString: Untagged
@@ -13149,6 +14947,27 @@ Transform:
   - {fileID: 7459115268332637808}
   m_Father: {fileID: 4107118678968378985}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5923066907092451281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5295703632116921879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5304162156844146373
 GameObject:
   m_ObjectHideFlags: 0
@@ -13817,6 +15636,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 497368842870401375}
+  - component: {fileID: 9179548098033923066}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_5"
   m_TagString: Untagged
@@ -13840,6 +15660,27 @@ Transform:
   - {fileID: 2045524003434660412}
   m_Father: {fileID: 3939890295013963880}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9179548098033923066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5517183621950888912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5530652760787177834
 GameObject:
   m_ObjectHideFlags: 0
@@ -13849,6 +15690,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3946730468817636832}
+  - component: {fileID: 6231949093312937555}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_0"
   m_TagString: Untagged
@@ -13872,6 +15714,27 @@ Transform:
   - {fileID: 3087292944734168357}
   m_Father: {fileID: 3026495524488740445}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6231949093312937555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5530652760787177834}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5535483783167975658
 GameObject:
   m_ObjectHideFlags: 0
@@ -13881,6 +15744,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2208218960590376001}
+  - component: {fileID: 7537109894687590383}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_1"
   m_TagString: Untagged
@@ -13904,6 +15768,27 @@ Transform:
   - {fileID: 9133083894681737083}
   m_Father: {fileID: 3369676970511050322}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7537109894687590383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5535483783167975658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5544344511647323651
 GameObject:
   m_ObjectHideFlags: 0
@@ -13977,6 +15862,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2018831798034600788}
+  - component: {fileID: 3072740303784178768}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_0"
   m_TagString: Untagged
@@ -14000,6 +15886,27 @@ Transform:
   - {fileID: 8290744558427442745}
   m_Father: {fileID: 3913455467191838368}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3072740303784178768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5555951744650732169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5565269422401260390
 GameObject:
   m_ObjectHideFlags: 0
@@ -14155,6 +16062,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1827878619543497393}
+  - component: {fileID: 8266237959010632796}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_1"
   m_TagString: Untagged
@@ -14178,6 +16086,27 @@ Transform:
   - {fileID: 3369676970511050322}
   m_Father: {fileID: 5669894939134622024}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8266237959010632796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5691543878740184891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5706043343345016551
 GameObject:
   m_ObjectHideFlags: 0
@@ -14219,6 +16148,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5869160169126779921}
+  - component: {fileID: 7308112315622310948}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_4"
   m_TagString: Untagged
@@ -14242,6 +16172,27 @@ Transform:
   - {fileID: 7652517409034576266}
   m_Father: {fileID: 2939759500899346532}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7308112315622310948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5708391480356949773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5712647712489030229
 GameObject:
   m_ObjectHideFlags: 0
@@ -14251,6 +16202,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9194249161431901074}
+  - component: {fileID: 383712038841815245}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_7"
   m_TagString: Untagged
@@ -14274,6 +16226,27 @@ Transform:
   - {fileID: 7150359228098529875}
   m_Father: {fileID: 136357824765228075}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &383712038841815245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5712647712489030229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5714853955282218105
 GameObject:
   m_ObjectHideFlags: 0
@@ -14283,6 +16256,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2974828953583562979}
+  - component: {fileID: 4683941377046762429}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_2"
   m_TagString: Untagged
@@ -14306,6 +16280,27 @@ Transform:
   - {fileID: 4449258578308541542}
   m_Father: {fileID: 5590635451004894069}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4683941377046762429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5714853955282218105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5730682900682042369
 GameObject:
   m_ObjectHideFlags: 0
@@ -14410,6 +16405,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 944124742384816175}
+  - component: {fileID: 1899662149731169734}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_0"
   m_TagString: Untagged
@@ -14433,6 +16429,27 @@ Transform:
   - {fileID: 6682237154078318745}
   m_Father: {fileID: 8290744558427442745}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1899662149731169734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5775445935479019110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5778284441528341090
 GameObject:
   m_ObjectHideFlags: 0
@@ -14535,6 +16552,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4107118678968378985}
+  - component: {fileID: 4843484009984852330}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_6"
   m_TagString: Untagged
@@ -14558,6 +16576,27 @@ Transform:
   - {fileID: 574937081790759874}
   m_Father: {fileID: 796975614933928473}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4843484009984852330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5796681403712708892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5803112700523981602
 GameObject:
   m_ObjectHideFlags: 0
@@ -14694,6 +16733,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6124551584913232552}
+  - component: {fileID: 1503209322059337129}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_3"
   m_TagString: Untagged
@@ -14717,6 +16757,27 @@ Transform:
   - {fileID: 935464131862128334}
   m_Father: {fileID: 5411509559795104049}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1503209322059337129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5858303421403770294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &5897526607604803949
 GameObject:
   m_ObjectHideFlags: 0
@@ -15150,6 +17211,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2078957170152942444}
+  - component: {fileID: 6463243255226008941}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_4"
   m_TagString: Untagged
@@ -15173,6 +17235,27 @@ Transform:
   - {fileID: 806345076730953810}
   m_Father: {fileID: 3731199208772758603}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6463243255226008941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6057300149286044619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6071845668839149425
 GameObject:
   m_ObjectHideFlags: 0
@@ -15278,6 +17361,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3231813838559179214}
+  - component: {fileID: 3999847746701467967}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_7"
   m_TagString: Untagged
@@ -15301,6 +17385,27 @@ Transform:
   - {fileID: 1917093052014555109}
   m_Father: {fileID: 241185339927827792}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3999847746701467967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6092314418549527289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6105714582512420697
 GameObject:
   m_ObjectHideFlags: 0
@@ -15468,6 +17573,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8615561390329575014}
+  - component: {fileID: 7858017566964749410}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_5"
   m_TagString: Untagged
@@ -15491,6 +17597,27 @@ Transform:
   - {fileID: 6273076024430687465}
   m_Father: {fileID: 1902213001615874546}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7858017566964749410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6139003674241395545}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6149654450833400659
 GameObject:
   m_ObjectHideFlags: 0
@@ -15824,6 +17951,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3501210018204150951}
+  - component: {fileID: 3790163970949691807}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_1"
   m_TagString: Untagged
@@ -15847,6 +17975,27 @@ Transform:
   - {fileID: 5425030622133892225}
   m_Father: {fileID: 6616336874892147911}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3790163970949691807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6279561579386754921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6301557922817307144
 GameObject:
   m_ObjectHideFlags: 0
@@ -15983,6 +18132,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 153485306889410707}
+  - component: {fileID: 678524819498469782}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_1_5"
   m_TagString: Untagged
@@ -16006,6 +18156,27 @@ Transform:
   - {fileID: 2348736428837556694}
   m_Father: {fileID: 8559882298278453261}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &678524819498469782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6360434777370656714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6361523821745359328
 GameObject:
   m_ObjectHideFlags: 0
@@ -16274,6 +18445,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3491365924676838636}
+  - component: {fileID: 338319564727664758}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_3"
   m_TagString: Untagged
@@ -16297,6 +18469,27 @@ Transform:
   - {fileID: 9174873359151303415}
   m_Father: {fileID: 2581217483462252195}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &338319564727664758
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6504228467269033485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6512563212553735096
 GameObject:
   m_ObjectHideFlags: 0
@@ -16432,6 +18625,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4488590294976895744}
+  - component: {fileID: 2770803594599385959}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_5"
   m_TagString: Untagged
@@ -16455,6 +18649,27 @@ Transform:
   - {fileID: 1902213001615874546}
   m_Father: {fileID: 2045524003434660412}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2770803594599385959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6573070776753539468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6609663245829483092
 GameObject:
   m_ObjectHideFlags: 0
@@ -16559,6 +18774,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1581247352393868225}
+  - component: {fileID: 6956103425701329998}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_0"
   m_TagString: Untagged
@@ -16582,6 +18798,27 @@ Transform:
   - {fileID: 3913455467191838368}
   m_Father: {fileID: 1643149511863232055}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6956103425701329998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6652038600363468184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6663169073286162250
 GameObject:
   m_ObjectHideFlags: 0
@@ -16591,6 +18828,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4838609750826765918}
+  - component: {fileID: 7840539777139235295}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_1"
   m_TagString: Untagged
@@ -16614,6 +18852,27 @@ Transform:
   - {fileID: 7120250908031660995}
   m_Father: {fileID: 2128140122050331567}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7840539777139235295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6663169073286162250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6682449271470542782
 GameObject:
   m_ObjectHideFlags: 0
@@ -16655,6 +18914,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 574778003401403158}
+  - component: {fileID: 2996533077422584427}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_4_end"
   m_TagString: Untagged
@@ -16677,6 +18937,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3818136749542069369}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2996533077422584427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6684542613953877474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6731613514641589160
 GameObject:
   m_ObjectHideFlags: 0
@@ -16909,6 +19190,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7150359228098529875}
+  - component: {fileID: 406704720019096985}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_7"
   m_TagString: Untagged
@@ -16932,6 +19214,27 @@ Transform:
   - {fileID: 2534065509760431171}
   m_Father: {fileID: 9194249161431901074}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &406704720019096985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6850372841034961296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6852700503170357680
 GameObject:
   m_ObjectHideFlags: 0
@@ -17037,6 +19340,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1902213001615874546}
+  - component: {fileID: 7888677439570675359}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_5"
   m_TagString: Untagged
@@ -17060,6 +19364,27 @@ Transform:
   - {fileID: 8615561390329575014}
   m_Father: {fileID: 4488590294976895744}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7888677439570675359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6924180134290210178}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6931042843859583918
 GameObject:
   m_ObjectHideFlags: 0
@@ -17101,6 +19426,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5329853403035923410}
+  - component: {fileID: 8721508250556230780}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_5_end"
   m_TagString: Untagged
@@ -17123,6 +19449,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 5732710929448470931}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8721508250556230780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6932942995036735017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6933189845579489856
 GameObject:
   m_ObjectHideFlags: 0
@@ -17164,6 +19511,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8642204965410998955}
+  - component: {fileID: 153281320130000986}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_2"
   m_TagString: Untagged
@@ -17187,6 +19535,27 @@ Transform:
   - {fileID: 405720609623871347}
   m_Father: {fileID: 2052948103591363810}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &153281320130000986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6958495707886618832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6961273358040934525
 GameObject:
   m_ObjectHideFlags: 0
@@ -17196,6 +19565,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2128140122050331567}
+  - component: {fileID: 7074330207193145986}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_1"
   m_TagString: Untagged
@@ -17219,6 +19589,27 @@ Transform:
   - {fileID: 4838609750826765918}
   m_Father: {fileID: 9133083894681737083}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7074330207193145986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6961273358040934525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6962886918029037411
 GameObject:
   m_ObjectHideFlags: 0
@@ -17260,6 +19651,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2052948103591363810}
+  - component: {fileID: 7416268304015812339}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_2"
   m_TagString: Untagged
@@ -17283,6 +19675,27 @@ Transform:
   - {fileID: 8642204965410998955}
   m_Father: {fileID: 8648290458610956230}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7416268304015812339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6965674755308685689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &6975211048144226240
 GameObject:
   m_ObjectHideFlags: 0
@@ -17354,6 +19767,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 818779493359553635}
+  - component: {fileID: 7937789360418407118}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_2"
   m_TagString: Untagged
@@ -17377,6 +19791,27 @@ Transform:
   - {fileID: 6576672718812837601}
   m_Father: {fileID: 3611469797515110620}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7937789360418407118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7002107236472417585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7033788487834615158
 GameObject:
   m_ObjectHideFlags: 0
@@ -17514,6 +19949,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5403094900423672468}
+  - component: {fileID: 5088787554337313030}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_0_7"
   m_TagString: Untagged
@@ -17537,6 +19973,27 @@ Transform:
   - {fileID: 5736025765485867151}
   m_Father: {fileID: 3790911121592859795}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5088787554337313030
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7099793726069613910}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7166724113582278797
 GameObject:
   m_ObjectHideFlags: 0
@@ -17642,6 +20099,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5566838598537661857}
+  - component: {fileID: 5114508879056111237}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_6_end"
   m_TagString: Untagged
@@ -17664,6 +20122,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 7562367253491774675}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5114508879056111237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7246474837754615284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7254478654070746488
 GameObject:
   m_ObjectHideFlags: 0
@@ -17801,6 +20280,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8224755030787398064}
+  - component: {fileID: 4664586080158048704}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_3"
   m_TagString: Untagged
@@ -17824,6 +20304,27 @@ Transform:
   - {fileID: 488048323115778348}
   m_Father: {fileID: 6776869472611339295}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4664586080158048704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7361733257737756516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7370889669464146629
 GameObject:
   m_ObjectHideFlags: 0
@@ -17896,6 +20397,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4454242551904404131}
+  - component: {fileID: 2547445239389434697}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_0"
   m_TagString: Untagged
@@ -17919,6 +20421,27 @@ Transform:
   - {fileID: 3026495524488740445}
   m_Father: {fileID: 3750341190377295407}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2547445239389434697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7423223503629572063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7423997950428316094
 GameObject:
   m_ObjectHideFlags: 0
@@ -17960,6 +20483,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5425030622133892225}
+  - component: {fileID: 3035352212384073361}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_1"
   m_TagString: Untagged
@@ -17983,6 +20507,27 @@ Transform:
   - {fileID: 9186517676957593205}
   m_Father: {fileID: 3501210018204150951}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3035352212384073361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7430533269378449334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7432685745725073509
 GameObject:
   m_ObjectHideFlags: 0
@@ -17992,6 +20537,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2516440998200097579}
+  - component: {fileID: 4683841583969720853}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_5"
   m_TagString: Untagged
@@ -18015,6 +20561,27 @@ Transform:
   - {fileID: 7810827037807797258}
   m_Father: {fileID: 2348736428837556694}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4683841583969720853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7432685745725073509}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7466371674985284937
 GameObject:
   m_ObjectHideFlags: 0
@@ -18121,6 +20688,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5411509559795104049}
+  - component: {fileID: 1526955261228187798}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_4_3"
   m_TagString: Untagged
@@ -18144,6 +20712,27 @@ Transform:
   - {fileID: 6124551584913232552}
   m_Father: {fileID: 629189430849205435}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1526955261228187798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7501158851741447423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7512121621939027133
 GameObject:
   m_ObjectHideFlags: 0
@@ -18326,6 +20915,11 @@ MonoBehaviour:
   directionMode: 2
   moveSpeed: 3
   crouchSpeed: 1.5
+  crouchHeightRatio: 0.65
+  slideHeightRatio: 0.45
+  stanceObstructionLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
   slideDeceleration: 3
   sprintSpeed: 6
   rotationSmoothTime: 0.1
@@ -18387,6 +20981,8 @@ MonoBehaviour:
   - {fileID: 3275213384281174370, guid: e5dd683161ffa429aa94b8ef18a33bfe, type: 3}
   lookTarget: {fileID: 4509585233621980499}
   initialModeName: FreeLook
+  crouchAimHeightOffset: 0.6
+  crouchAimTransitionSpeed: 4
   enableLookInput: 1
   defaultLookSensitivity: 1
   defaultVerticalLookLimit: 70
@@ -18680,6 +21276,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3841279227999089789}
+  - component: {fileID: 2426283693346873905}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_2"
   m_TagString: Untagged
@@ -18703,6 +21300,27 @@ Transform:
   - {fileID: 8126219240219965473}
   m_Father: {fileID: 5544150185144622530}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2426283693346873905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7519586689808672477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7569100946540712514
 GameObject:
   m_ObjectHideFlags: 0
@@ -18810,6 +21428,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7459115268332637808}
+  - component: {fileID: 2147380579443580992}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_12_6"
   m_TagString: Untagged
@@ -18833,6 +21452,27 @@ Transform:
   - {fileID: 7562367253491774675}
   m_Father: {fileID: 574937081790759874}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2147380579443580992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7593669973837087278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7620559287913730220
 GameObject:
   m_ObjectHideFlags: 0
@@ -18874,6 +21514,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1519208705584077793}
+  - component: {fileID: 1613754639957261024}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_7"
   m_TagString: Untagged
@@ -18897,6 +21538,27 @@ Transform:
   - {fileID: 241185339927827792}
   m_Father: {fileID: 5736025765485867151}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1613754639957261024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7658416884286183004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7674624945670806105
 GameObject:
   m_ObjectHideFlags: 0
@@ -19102,6 +21764,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8276711265786440612}
+  - component: {fileID: 3912647414918921169}
   m_Layer: 0
   m_Name: "\u639B\u5E36_7_1.R"
   m_TagString: Untagged
@@ -19125,6 +21788,27 @@ Transform:
   - {fileID: 6890519051578993482}
   m_Father: {fileID: 240542778774597571}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3912647414918921169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7798501066170867806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7798556358681887383
 GameObject:
   m_ObjectHideFlags: 0
@@ -19196,6 +21880,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1643149511863232055}
+  - component: {fileID: 606793537737570937}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_0"
   m_TagString: Untagged
@@ -19219,6 +21904,27 @@ Transform:
   - {fileID: 1581247352393868225}
   m_Father: {fileID: 3087292944734168357}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &606793537737570937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7829759370951498818}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7873267109647163656
 GameObject:
   m_ObjectHideFlags: 0
@@ -19420,6 +22126,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 852757433762600677}
+  - component: {fileID: 5760141184510278671}
   m_Layer: 0
   m_Name: "\u639B\u5E36_0_1.R"
   m_TagString: Untagged
@@ -19443,6 +22150,27 @@ Transform:
   - {fileID: 1586873480195899486}
   m_Father: {fileID: 185107851081380224}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5760141184510278671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7980622368177996923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &7988186068555271422
 GameObject:
   m_ObjectHideFlags: 0
@@ -20147,6 +22875,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7652517409034576266}
+  - component: {fileID: 5209997491799171277}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_2_4"
   m_TagString: Untagged
@@ -20170,6 +22899,27 @@ Transform:
   - {fileID: 4343030119667961617}
   m_Father: {fileID: 5869160169126779921}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5209997491799171277
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8009495521550543347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8010371553620405363
 GameObject:
   m_ObjectHideFlags: 0
@@ -20179,6 +22929,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 241185339927827792}
+  - component: {fileID: 5837139741173281645}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_3_7"
   m_TagString: Untagged
@@ -20202,6 +22953,27 @@ Transform:
   - {fileID: 3231813838559179214}
   m_Father: {fileID: 1519208705584077793}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5837139741173281645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8010371553620405363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8010916304416438532
 GameObject:
   m_ObjectHideFlags: 0
@@ -20275,6 +23047,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8290744558427442745}
+  - component: {fileID: 8201359873053457281}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_10_0"
   m_TagString: Untagged
@@ -20298,6 +23071,27 @@ Transform:
   - {fileID: 944124742384816175}
   m_Father: {fileID: 2018831798034600788}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8201359873053457281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8014972264884915083}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8036755842962649800
 GameObject:
   m_ObjectHideFlags: 0
@@ -20592,6 +23386,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3812212281447403738}
+  - component: {fileID: 1184078606644431831}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_4"
   m_TagString: Untagged
@@ -20615,6 +23410,27 @@ Transform:
   - {fileID: 3731199208772758603}
   m_Father: {fileID: 7397085964299300495}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1184078606644431831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8186292762090967314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8206784729767611693
 GameObject:
   m_ObjectHideFlags: 0
@@ -20656,6 +23472,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6576672718812837601}
+  - component: {fileID: 8627468195210751345}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_2"
   m_TagString: Untagged
@@ -20679,6 +23496,27 @@ Transform:
   - {fileID: 8648290458610956230}
   m_Father: {fileID: 818779493359553635}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8627468195210751345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8207808554433338764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8215059580956850850
 GameObject:
   m_ObjectHideFlags: 0
@@ -20688,6 +23526,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7906913009915175544}
+  - component: {fileID: 5592688551744660405}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_6"
   m_TagString: Untagged
@@ -20711,6 +23550,27 @@ Transform:
   - {fileID: 2097018575529021937}
   m_Father: {fileID: 3410402888825419300}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5592688551744660405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8215059580956850850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8232805038498485812
 GameObject:
   m_ObjectHideFlags: 0
@@ -20782,6 +23642,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6491194076477116886}
+  - component: {fileID: 8908327815777114488}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_6_4"
   m_TagString: Untagged
@@ -20805,6 +23666,27 @@ Transform:
   - {fileID: 2210644488807562257}
   m_Father: {fileID: 4074691533479841444}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8908327815777114488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8276584547780567658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8282760362312023848
 GameObject:
   m_ObjectHideFlags: 0
@@ -20878,6 +23760,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 536363911195058685}
+  - component: {fileID: 7545783553900896253}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_0"
   m_TagString: Untagged
@@ -20901,6 +23784,27 @@ Transform:
   - {fileID: 4803212356616417425}
   m_Father: {fileID: 6682237154078318745}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7545783553900896253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8308696934704215645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8321231430824450841
 GameObject:
   m_ObjectHideFlags: 0
@@ -21350,6 +24254,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1356150858210211342}
+  - component: {fileID: 2430485847316983532}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_2_end"
   m_TagString: Untagged
@@ -21372,6 +24277,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8126219240219965473}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2430485847316983532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8536942893919581127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8542689958387060001
 GameObject:
   m_ObjectHideFlags: 0
@@ -21381,6 +24307,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8648290458610956230}
+  - component: {fileID: 6164734807878482664}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_2"
   m_TagString: Untagged
@@ -21404,6 +24331,27 @@ Transform:
   - {fileID: 2052948103591363810}
   m_Father: {fileID: 6576672718812837601}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6164734807878482664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8542689958387060001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8551517384126666806
 GameObject:
   m_ObjectHideFlags: 0
@@ -21542,6 +24490,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6616336874892147911}
+  - component: {fileID: 8558701270720403667}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_1"
   m_TagString: Untagged
@@ -21565,6 +24514,27 @@ Transform:
   - {fileID: 3501210018204150951}
   m_Father: {fileID: 7120250908031660995}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8558701270720403667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8571175502940826072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8571790215987820204
 GameObject:
   m_ObjectHideFlags: 0
@@ -21732,6 +24702,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2210644488807562257}
+  - component: {fileID: 7586054547251990469}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_7_4"
   m_TagString: Untagged
@@ -21755,6 +24726,27 @@ Transform:
   - {fileID: 7397085964299300495}
   m_Father: {fileID: 6491194076477116886}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7586054547251990469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8677225925791494036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8696113556124186614
 GameObject:
   m_ObjectHideFlags: 0
@@ -21796,6 +24788,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5732710929448470931}
+  - component: {fileID: 7430968507832244094}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_5"
   m_TagString: Untagged
@@ -21819,6 +24812,27 @@ Transform:
   - {fileID: 5329853403035923410}
   m_Father: {fileID: 6273076024430687465}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7430968507832244094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8710450536466286363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8721272918657664888
 GameObject:
   m_ObjectHideFlags: 0
@@ -21859,6 +24873,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2581217483462252195}
+  - component: {fileID: 1321709066526569661}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_8_3"
   m_TagString: Untagged
@@ -21882,6 +24897,27 @@ Transform:
   - {fileID: 3491365924676838636}
   m_Father: {fileID: 1483714379271329431}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1321709066526569661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8761430044357343720}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8763329411028946247
 GameObject:
   m_ObjectHideFlags: 0
@@ -22113,6 +25149,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3410402888825419300}
+  - component: {fileID: 7034997940054822639}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_5_6"
   m_TagString: Untagged
@@ -22136,6 +25173,27 @@ Transform:
   - {fileID: 7906913009915175544}
   m_Father: {fileID: 3383692417334790460}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7034997940054822639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8810779665761783716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8813469216761216384
 GameObject:
   m_ObjectHideFlags: 0
@@ -22241,6 +25299,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6890519051578993482}
+  - component: {fileID: 2395511806235326565}
   m_Layer: 0
   m_Name: "\u639B\u5E36_8_1.R"
   m_TagString: Untagged
@@ -22264,6 +25323,27 @@ Transform:
   - {fileID: 7685116356690707902}
   m_Father: {fileID: 8276711265786440612}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2395511806235326565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8866678440164591231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8880897905746222980
 GameObject:
   m_ObjectHideFlags: 0
@@ -22401,6 +25481,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7562367253491774675}
+  - component: {fileID: 4509800755711480976}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_13_6"
   m_TagString: Untagged
@@ -22424,6 +25505,27 @@ Transform:
   - {fileID: 5566838598537661857}
   m_Father: {fileID: 7459115268332637808}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4509800755711480976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8909881910868521548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8918748364561947410
 GameObject:
   m_ObjectHideFlags: 0
@@ -22471,6 +25573,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 136357824765228075}
+  - component: {fileID: 6887181842628950076}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_11_7"
   m_TagString: Untagged
@@ -22494,6 +25597,27 @@ Transform:
   - {fileID: 9194249161431901074}
   m_Father: {fileID: 2667965462102041516}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6887181842628950076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8950090537316146141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &8985747839466168390
 GameObject:
   m_ObjectHideFlags: 0
@@ -22834,6 +25958,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7685116356690707902}
+  - component: {fileID: 7734658602411126924}
   m_Layer: 0
   m_Name: "\u639B\u5E36_9_1.R"
   m_TagString: Untagged
@@ -22857,6 +25982,27 @@ Transform:
   - {fileID: 4038387547902901086}
   m_Father: {fileID: 6890519051578993482}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7734658602411126924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9102925428750574649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 1
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.4
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &9134179382052145116
 GameObject:
   m_ObjectHideFlags: 0
@@ -22897,6 +26043,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4320098245736653692}
+  - component: {fileID: 6652161624850202086}
   m_Layer: 0
   m_Name: "\u5F8C\u9AEA_9_7"
   m_TagString: Untagged
@@ -22920,6 +26067,27 @@ Transform:
   - {fileID: 2667965462102041516}
   m_Father: {fileID: 1638502861280854420}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6652161624850202086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9150514450468164386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a942e03b39600e41a1b161e958048f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VRM10::UniVRM10.VRM10SpringBoneJoint
+  m_stiffnessForce: 2
+  m_gravityPower: 0.1
+  m_gravityDir: {x: 0, y: -1, z: 0}
+  m_dragForce: 0.8
+  m_jointRadius: 0.02
+  m_anglelimitType: 0
+  m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
+  m_pitch: 3.1415927
+  m_yaw: 0
 --- !u!1 &9164463424446426306
 GameObject:
   m_ObjectHideFlags: 0
