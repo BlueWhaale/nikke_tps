@@ -164,8 +164,7 @@ namespace Blocks.Gameplay.Shooter
         {
             if (m_IsAiming)
             {
-                m_IsAiming = false;
-                if (onAimingStateChanged != null) onAimingStateChanged.Raise(false);
+                SetAiming(false);
 
                 if (m_PlayerManager != null && m_PlayerManager.CoreCamera != null)
                 {
@@ -204,8 +203,7 @@ namespace Blocks.Gameplay.Shooter
                 return;
             }
 
-            m_IsAiming = !m_IsAiming;
-            if (onAimingStateChanged != null) onAimingStateChanged.Raise(m_IsAiming);
+            SetAiming(!m_IsAiming);
 
             if (m_PlayerManager.CoreCamera != null)
             {
@@ -220,6 +218,17 @@ namespace Blocks.Gameplay.Shooter
             {
                 m_PlayerManager.CoreMovement.PlayerRotationMode = m_PlayerManager.CoreCamera.CurrentPlayerRotationMode;
             }
+        }
+
+        private void SetAiming(bool isAiming)
+        {
+            m_IsAiming = isAiming;
+            if (m_PlayerManager != null && m_PlayerManager.CoreMovement != null)
+            {
+                m_PlayerManager.CoreMovement.IsSprintBlocked = isAiming;
+            }
+
+            if (onAimingStateChanged != null) onAimingStateChanged.Raise(isAiming);
         }
 
         #endregion

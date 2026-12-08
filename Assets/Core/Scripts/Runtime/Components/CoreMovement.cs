@@ -164,7 +164,12 @@ namespace Blocks.Gameplay.Core
         /// <summary>
         /// Gets a value indicating whether the character is currently sprinting.
         /// </summary>
-        public bool IsSprinting => m_SprintRequested && !IsCrouching;
+        public bool IsSprinting => m_SprintRequested && !IsCrouching && !IsSprintBlocked;
+
+        /// <summary>
+        /// Temporarily prevents sprinting while preserving held sprint input.
+        /// </summary>
+        public bool IsSprintBlocked { get; set; }
 
         /// <summary>
         /// Gets whether crouch is held while grounded.

@@ -83,15 +83,16 @@ namespace Blocks.Gameplay.Core
             // Determine if we should be using sprint speed
             // If we are grounded, we check the current sprint state
             // If we are in the air and conserving momentum, we use the state from when we left the ground
-            bool useSprintSpeed = m_Motor.IsGrounded ? m_Motor.IsSprinting : (conserveMomentum && m_WasSprinting);
+            bool useSprintSpeed = !m_Motor.IsSprintBlocked &&
+                (m_Motor.IsGrounded ? m_Motor.IsSprinting : conserveMomentum && m_WasSprinting);
             
             // Determine the target speed based on whether the player is sprinting
             float targetSpeed = m_Motor.IsCrouching
                 ? m_Motor.crouchSpeed
                 : (useSprintSpeed ? m_Motor.sprintSpeed : m_Motor.moveSpeed);
 
-            // If grounded, update our sprint state memory
-            if (m_Motor.IsGrounded)
+            // Clear stored sprint momentum when sprinting is blocked, even in the air.
+            if (m_Motor.IsGrounded || m_Motor.IsSprintBlocked)
             {
                 m_WasSprinting = m_Motor.IsSprinting;
             }
