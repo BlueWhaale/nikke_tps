@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 113e9abcac0361b44a899115d7445db6
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_0_material
+    second: {fileID: 2100000, guid: 2b95a032a4dfbcf42b4c4e17c61dab9b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_10_material
+    second: {fileID: 2100000, guid: 5291085273cf2c545a268b417ac35929, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_11_material
+    second: {fileID: 2100000, guid: f3c8ce877bb0c7d44ab7215dbf829be0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_12_material
+    second: {fileID: 2100000, guid: 0d10f25ad0f45d043b0b0f3424a270a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_13_material
+    second: {fileID: 2100000, guid: 0b0d8cb940a5f0a43ae6e9a510bf5611, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_14_material
+    second: {fileID: 2100000, guid: cbe5a3ddb7ec60848af4d5961a65fa50, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_15_material
+    second: {fileID: 2100000, guid: 6e20b705201fd5e479b1cc7ccc026396, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_16_material
+    second: {fileID: 2100000, guid: 8870c510a6db35e4bbcacac3cb1332b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_1_material
+    second: {fileID: 2100000, guid: 0228c74c4c1603848b7934777c8b096e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_2_material
+    second: {fileID: 2100000, guid: 2be2101b869ecdc478513a3816519797, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_3_material
+    second: {fileID: 2100000, guid: e2c704f332393f04999ad4b0c68f385a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_4_material
+    second: {fileID: 2100000, guid: 83443c7a5a4fe4444932b2783510f9b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_5_material
+    second: {fileID: 2100000, guid: 11a44fdf8caf98445bb2b026630ebea5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_6_material
+    second: {fileID: 2100000, guid: 4940f28e570a265448a25c1900b75436, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_7_material
+    second: {fileID: 2100000, guid: 2ed6b1f04aa1c3a43ba3513b030d8ed8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_8_material
+    second: {fileID: 2100000, guid: 6edad6eabeb4fe245a39fba851d13c9e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_9_material
+    second: {fileID: 2100000, guid: 9dbeb4a96e765a3488c1ddf8177a7b39, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_0_basecolor
+    second: {fileID: 2800000, guid: 6b4f7a64dbfcc3442a7297000867c305, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_0_metallic
+    second: {fileID: 2800000, guid: bc539754230f2e84da96a2ebaf07352b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_0_normal
+    second: {fileID: 2800000, guid: d2120970f8f972043876e88ac5d969a0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_0_roughness
+    second: {fileID: 2800000, guid: a2dba4f937751fa4591eb8abc84546c6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_10_basecolor
+    second: {fileID: 2800000, guid: e8bc89d2b2c1aa94ca7c78b20153fe23, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_10_metallic
+    second: {fileID: 2800000, guid: 3718463c35418ed4d8bae104ee261e8e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_10_normal
+    second: {fileID: 2800000, guid: 12e72a0dce40f02499e54bb098389147, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_10_roughness
+    second: {fileID: 2800000, guid: 11c1b47124af73a48a10a270fb8c663e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_11_basecolor
+    second: {fileID: 2800000, guid: f29f149131bc32144b34a6da35f00b25, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_11_metallic
+    second: {fileID: 2800000, guid: 9280369d211558948b2dd451a6151a0f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_11_normal
+    second: {fileID: 2800000, guid: 89f70a3ea67363949ba26bd828e7efc0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_11_roughness
+    second: {fileID: 2800000, guid: d0bf5c987bfadc147bc4f4eed28a8437, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_12_basecolor
+    second: {fileID: 2800000, guid: df6213ab6a54cf74e80ef57d82ea041f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_12_metallic
+    second: {fileID: 2800000, guid: e8b616c4934553c42847438f0585a3e4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_12_normal
+    second: {fileID: 2800000, guid: 35a8e09a7e2ccc842a6d4323ddfb23ee, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_12_roughness
+    second: {fileID: 2800000, guid: 91fc2de87819d644a9e63992f1ad4b64, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_13_basecolor
+    second: {fileID: 2800000, guid: db981ce51277b4648a4fb24190d0ad60, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_13_metallic
+    second: {fileID: 2800000, guid: a53483da30746c64abb1e933ece65dfe, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_13_normal
+    second: {fileID: 2800000, guid: 22b6b54da937e564299f077348e1b37a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_13_roughness
+    second: {fileID: 2800000, guid: 929637a242e8d1a4094fa47a8a24ce78, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_14_basecolor
+    second: {fileID: 2800000, guid: 93bbc2a05e873b246ae75a1738c81581, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_14_metallic
+    second: {fileID: 2800000, guid: ad96358dd5353e14e9e0c38485af3e0d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_14_normal
+    second: {fileID: 2800000, guid: c941f214fe04ec34384c99d4f34fc5f1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_14_roughness
+    second: {fileID: 2800000, guid: 8706400b2e377d043abd81c904a4a70a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_15_basecolor
+    second: {fileID: 2800000, guid: ca9eeca6b9b1d894eb7377da66eadd77, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_15_metallic
+    second: {fileID: 2800000, guid: 45205e4fc5c2128489a6127a781ad952, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_15_normal
+    second: {fileID: 2800000, guid: 62f9a6b0983e17a4e8d5b73cfda80b0f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_15_roughness
+    second: {fileID: 2800000, guid: 5da4305dd5d72dd4490db125a54e8a69, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_16_basecolor
+    second: {fileID: 2800000, guid: 9f0d288b31f935849a932581881336e9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_16_metallic
+    second: {fileID: 2800000, guid: bd10e75f701dbd9459ce4504ef0adde4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_16_normal
+    second: {fileID: 2800000, guid: ee168d39696de5e4dae5e01c6d8560a7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_16_roughness
+    second: {fileID: 2800000, guid: e10fd015d64411e4aa3936a30cbc73cc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_1_basecolor
+    second: {fileID: 2800000, guid: 7788baa4a36113b4e92d320619e1730e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_1_metallic
+    second: {fileID: 2800000, guid: 3cd4faae18c1ece428da2bb015e3532b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_1_normal
+    second: {fileID: 2800000, guid: b6c63dcd7f6bc1c4b9a0c72954c05419, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_1_roughness
+    second: {fileID: 2800000, guid: 8ab989f60aa6dbc428088e25223f8270, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_2_basecolor
+    second: {fileID: 2800000, guid: a7035dc46b20ee64a97c7405ebbae5a8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_2_metallic
+    second: {fileID: 2800000, guid: c9e933a4767190440b9cfd52720821ca, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_2_normal
+    second: {fileID: 2800000, guid: f3f39bda38442914a90dcdb3223ac081, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_2_roughness
+    second: {fileID: 2800000, guid: 6778a41aa38d6ac4883985e3c4f083b8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_3_basecolor
+    second: {fileID: 2800000, guid: 814d718fc6d92bb438113def4d441426, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_3_metallic
+    second: {fileID: 2800000, guid: cb332cc884804c54cad05b4bc2f69ec5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_3_normal
+    second: {fileID: 2800000, guid: f4a975d6884c4964fabb0229c2714dc7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_3_roughness
+    second: {fileID: 2800000, guid: a6385dea1527cb54491b006fdce8c4b2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_4_basecolor
+    second: {fileID: 2800000, guid: f2dd38608a68c44498f2ad911f1cffb4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_4_metallic
+    second: {fileID: 2800000, guid: 8d6b307527709a14dba5c9105e1d367e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_4_normal
+    second: {fileID: 2800000, guid: 01d91e3504813fb42911788666f25431, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_4_roughness
+    second: {fileID: 2800000, guid: 94817ae7580370841a758a29798b175b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_5_basecolor
+    second: {fileID: 2800000, guid: 45eb19a05f88ed04391887cb964ce218, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_5_metallic
+    second: {fileID: 2800000, guid: 3cbdf7e5775a97e498c2acafb35c9366, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_5_normal
+    second: {fileID: 2800000, guid: 6e9c60bc1ec919849930891234d17948, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_5_roughness
+    second: {fileID: 2800000, guid: 74941dd22b8936048a76a5cedff00ecd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_6_basecolor
+    second: {fileID: 2800000, guid: 26583732248aad244960e8db38f5eddf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_6_metallic
+    second: {fileID: 2800000, guid: d40fe53fd95858e4fa5fa0da216e63cf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_6_normal
+    second: {fileID: 2800000, guid: 52d1b3c994f3e19489473a855af3223d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_6_roughness
+    second: {fileID: 2800000, guid: f26d966982fdee0459e268ede8c16795, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_7_basecolor
+    second: {fileID: 2800000, guid: 1dda0ba7a32de704fa51654297019f75, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_7_metallic
+    second: {fileID: 2800000, guid: afffdfa8dcc85d24e83bf89e86b8efe9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_7_normal
+    second: {fileID: 2800000, guid: f12b43fbb6fbc2240989a8c5ece50448, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_7_roughness
+    second: {fileID: 2800000, guid: 9d4dc063f965c47459ab70201f02b2e9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_8_basecolor
+    second: {fileID: 2800000, guid: 06eb7474ad60a9b4da580e0a0f16706c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_8_metallic
+    second: {fileID: 2800000, guid: 21c0426742cb5434f9164ea7b7870f91, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_8_normal
+    second: {fileID: 2800000, guid: 0ee97d9e23239a542b456bb282c2bcb7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_8_roughness
+    second: {fileID: 2800000, guid: 86563680dcd12cb41abe33ba892744f7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_9_basecolor
+    second: {fileID: 2800000, guid: 7c2c9b81aa7262548afacec931f66a6d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_9_metallic
+    second: {fileID: 2800000, guid: a9d96786589607a46b54249e957a0283, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_9_normal
+    second: {fileID: 2800000, guid: 0735ee7227dd0a54b819e022c325e75f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ice_spaceship_3d_model_tripo_part_9_roughness
+    second: {fileID: 2800000, guid: 6b11ea35134398247bec4fb06dd10bc7, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
