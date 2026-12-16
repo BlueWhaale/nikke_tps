@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 644545d193474bbc8a0075b1db54ac14
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - damageFont: {fileID: 12800000, guid: 459af166dfdbc504e840314a45220007, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData:
+  assetBundleName:
+  assetBundleVariant:

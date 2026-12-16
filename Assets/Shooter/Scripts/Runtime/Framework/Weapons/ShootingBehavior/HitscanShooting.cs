@@ -59,6 +59,7 @@ namespace Blocks.Gameplay.Shooter
                         amount = context.damage,
                         hitPoint = hit.point,
                         hitNormal = hit.normal,
+                        hitCollider = hit.collider,
                         attackerId = context.ownerId,
                         impactForce = finalDirection * hitForce
                     };

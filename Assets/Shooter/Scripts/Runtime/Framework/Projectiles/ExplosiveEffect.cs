@@ -156,6 +156,7 @@ namespace Blocks.Gameplay.Shooter
                     {
                         amount = damage,
                         hitPoint = hitCollider.ClosestPoint(explosionPosition),
+                        hitCollider = hitCollider,
                         hitNormal = (hitCollider.transform.position - explosionPosition).normalized,
                         attackerId = m_ShootingContext.ownerId,
                         impactForce = (damage * damageFalloff * Vector3.one)

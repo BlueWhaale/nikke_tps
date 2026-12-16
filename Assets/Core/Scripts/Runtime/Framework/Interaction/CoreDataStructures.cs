@@ -27,6 +27,9 @@ namespace Blocks.Gameplay.Core
         /// </summary>
         public Vector3 hitNormal;
 
+        /// <summary>The collider struck, when the hit originated from a physics query.</summary>
+        public Collider hitCollider;
+
         public ulong attackerId;
 
         /// <summary>
