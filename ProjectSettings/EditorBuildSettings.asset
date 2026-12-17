@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Nikke/Scenes/MainMenu.unity
+    guid: b021783843c8058429143f26ffb49cbc
+  - enabled: 1
     path: Assets/Core/TestScenes/[BB] Core.unity
     guid: 5492879da6a8a4759a6862bcc1e31e6e
   - enabled: 1
@@ -14,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Shooter/TestScenes/[BB] Shooter.unity
     guid: ca11eb50b69e04df28644ca096307470
+  - enabled: 1
+    path: Assets/Nikke/TestScenes/Blacksmith Arena.unity
+    guid: 616c8caab00760b49b1a602d41efb5c6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -1,0 +1,32 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Nikke/Scenes/MainMenu.uss?fileID=7433441132597879392&amp;guid=346d0749ec9d4a66a2f503ccd0630863&amp;type=3#MainMenu"/>
+    <ui:VisualElement picking-mode="Ignore" class="menu-screen">
+        <ui:VisualElement picking-mode="Ignore" class="menu-layout" style="margin-top: 0;">
+            <ui:VisualElement picking-mode="Ignore" name="VisualElement" class="title-block">
+                <ui:VisualElement picking-mode="Ignore" class="title-rule"/>
+                <ui:Label text="Rising Higher" picking-mode="Ignore" class="game-title" style="margin-top: -30px; font-size: 130px; width: 916px; -unity-text-auto-size: none; height: 322px;"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="menu-controls">
+                <ui:VisualElement name="menu-actions">
+                    <ui:Button name="movement-test" text="open movement test" enabled="true" class="action primary"/>
+                    <ui:Button name="shooting-test" text="open shooting test" class="action primary"/>
+                    <ui:VisualElement class="secondary-actions">
+                        <ui:Button name="options" text="Options" class="action secondary"/>
+                        <ui:Button name="quit" text="Quit" class="action secondary"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="options-panel" class="hidden">
+                    <ui:Label text="Options" class="section-title"/>
+                    <ui:VisualElement class="setting-heading">
+                        <ui:Label text="Master volume"/>
+                        <ui:Label name="volume-value"/>
+                    </ui:VisualElement>
+                    <ui:Slider name="master-volume" low-value="0" high-value="1"/>
+                    <ui:Toggle name="fullscreen" text="Fullscreen"/>
+                    <ui:Button name="back" text="Back" class="action"/>
+                </ui:VisualElement>
+                <ui:Label name="status" picking-mode="Ignore" class="status"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

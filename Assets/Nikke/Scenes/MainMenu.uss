@@ -1,0 +1,130 @@
+.menu-screen {
+    flex-grow: 1;
+    color: #f3f3f4;
+    font-size: 18px;
+}
+
+.menu-layout {
+    position: absolute;
+    top: 12%;
+    bottom: 9%;
+    left: 5.4%;
+    right: 5.4%;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.title-block {
+    max-width: 70%;
+}
+
+.menu-controls {
+    width: 306px;
+    max-width: 100%;
+}
+
+.title-rule {
+    width: 108px;
+    height: 6px;
+    background-color: #f71c23;
+}
+
+.game-title {
+    margin: 10px 0 0;
+    padding: 0;
+    font-size: 100px;
+    white-space: normal;
+    -unity-font-definition: url("project://database/Assets/Nikke/Art/DocteurAtomic-Clean.ttf?fileID=12800000&guid=f9b39e67f2dfe7d4cb25747c700459c5&type=3#DocteurAtomic-Clean");
+    -unity-font-style: normal;
+}
+
+.action {
+    height: 40px;
+    margin: 0 0 9px;
+    padding: 0 12px;
+    border-width: 1px;
+    border-color: #696a70;
+    border-radius: 3px;
+    background-color: rgba(0, 0, 0, 0);
+    color: #f3f3f4;
+    font-size: 18px;
+    -unity-text-align: middle-left;
+}
+
+.action.primary {
+    height: 44px;
+    border-left-width: 2px;
+    border-left-color: #f71c23;
+    -unity-font-style: bold;
+}
+
+.action:hover,
+.action:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: #b4b5bc;
+}
+
+.action.primary:hover,
+.action.primary:focus {
+    border-left-color: #ff4d53;
+}
+
+.action:active {
+    background-color: rgba(255, 255, 255, 0.23);
+}
+
+.secondary-actions,
+.setting-heading {
+    flex-direction: row;
+}
+
+.secondary-actions {
+    margin-top: 9px;
+}
+
+.action.secondary {
+    width: 112px;
+    -unity-text-align: middle-center;
+}
+
+#options {
+    margin-right: 10px;
+}
+
+.section-title {
+    margin: 0 0 12px;
+    padding: 0;
+    font-size: 26px;
+    -unity-font-style: bold;
+}
+
+.setting-heading {
+    justify-content: space-between;
+}
+
+#master-volume {
+    min-height: 32px;
+    margin: 0 0 10px;
+}
+
+#fullscreen {
+    min-height: 32px;
+    margin: 0 0 16px;
+}
+
+#master-volume:focus,
+#fullscreen:focus {
+    background-color: #364557;
+}
+
+.status {
+    min-height: 24px;
+    margin: 0;
+    padding: 0;
+    color: #c3cbd7;
+    font-size: 16px;
+}
+
+.hidden {
+    display: none;
+}
