@@ -1,6 +1,6 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
     <Style src="project://database/Assets/Nikke/Scenes/MainMenu.uss?fileID=7433441132597879392&amp;guid=346d0749ec9d4a66a2f503ccd0630863&amp;type=3#MainMenu"/>
-    <ui:VisualElement picking-mode="Ignore" class="menu-screen">
+    <ui:VisualElement name="main-menu" picking-mode="Ignore" class="menu-screen hidden">
         <ui:VisualElement picking-mode="Ignore" class="menu-layout" style="margin-top: 0;">
             <ui:VisualElement picking-mode="Ignore" name="VisualElement" class="title-block">
                 <ui:VisualElement picking-mode="Ignore" class="title-rule"/>
@@ -27,6 +27,38 @@
                 </ui:VisualElement>
                 <ui:Label name="status" picking-mode="Ignore" class="status"/>
             </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement picking-mode="Ignore" class="creator-credit">
+            <ui:Label text="made by" picking-mode="Ignore" class="credit-label"/>
+            <ui:Button name="creator-link" text="@bluewhaale" class="credit-link"/>
+            <ui:VisualElement picking-mode="Ignore" class="credit-whale"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="disclaimer" class="disclaimer-screen">
+        <ui:VisualElement class="disclaimer-card">
+            <ui:Label text="Disclaimer / 안내 및 면책 고지" class="disclaimer-title"/>
+            <ui:ScrollView class="disclaimer-scroll">
+                <ui:Label text="English" class="disclaimer-language"/>
+                <ui:Label text="1. All models, designs and effects provided in this game are the property of SHIFT UP / Level Infinite." class="disclaimer-copy"/>
+                <ui:Label text="2. This project was created with the help of generative AI." class="disclaimer-copy"/>
+                <ui:Label text="3. This is a non-commercial fan game based on Goddess of Victory: NIKKE. No income is generated from this project." class="disclaimer-copy"/>
+                <ui:Label text="4. This project is independently developed and is not affiliated with, sponsored by, or endorsed by SHIFT UP or Level Infinite." class="disclaimer-copy"/>
+                <ui:Label text="5. Gameplay, mechanics and story elements may differ from the original game and are unofficial interpretations." class="disclaimer-copy"/>
+                <ui:Label text="6. All original characters, trademarks, models, music and other assets belong to their respective rights holders." class="disclaimer-copy"/>
+                <ui:Label text="7. This is an experimental project that may contain bugs and unfinished content." class="disclaimer-copy"/>
+                <ui:Label text="8. Rights holders may contact the developer via GitHub (@BlueWhaale) regarding copyright or other intellectual property concerns." class="disclaimer-copy"/>
+                <ui:Label text="한국어" class="disclaimer-language"/>
+                <ui:Label text="1. 본 게임에 제공된 모델링, 디자인 및 이펙트의 권리는 SHIFT UP / Level Infinite에 귀속됩니다." class="disclaimer-copy"/>
+                <ui:Label text="2. 본 프로젝트는 생성형 AI의 도움을 받아 제작되었습니다." class="disclaimer-copy"/>
+                <ui:Label text="3. 본 게임은 승리의 여신: 니케를 기반으로 제작된 비영리 팬 게임이며, 본 프로젝트를 통해 어떠한 수익도 창출하지 않습니다." class="disclaimer-copy"/>
+                <ui:Label text="4. 본 프로젝트는 독립적으로 개발되었으며, SHIFT UP 또는 Level Infinite와 공식적인 제휴 관계가 없고 후원이나 공식 승인을 받지 않았습니다." class="disclaimer-copy"/>
+                <ui:Label text="5. 게임 플레이, 게임 시스템 및 스토리 요소는 원작과 다를 수 있으며 비공식적인 해석을 포함합니다." class="disclaimer-copy"/>
+                <ui:Label text="6. 원작의 캐릭터, 상표, 모델, 음악 및 기타 에셋에 대한 권리는 각 권리자에게 귀속됩니다." class="disclaimer-copy"/>
+                <ui:Label text="7. 본 프로젝트는 실험적인 프로젝트로, 버그 및 미완성 콘텐츠가 포함되어 있을 수 있습니다." class="disclaimer-copy"/>
+                <ui:Label text="8. 저작권 및 기타 지식재산권 관련 문의 사항이 있는 권리자는 GitHub(@BlueWhaale)를 통해 개발자에게 연락할 수 있습니다." class="disclaimer-copy"/>
+            </ui:ScrollView>
+            <ui:Toggle name="disclaimer-confirm" text="I have read and understood the above. / 위 내용을 읽고 이해했습니다." class="disclaimer-confirm"/>
+            <ui:Button name="disclaimer-continue" text="Continue / 계속" class="action primary disclaimer-continue"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

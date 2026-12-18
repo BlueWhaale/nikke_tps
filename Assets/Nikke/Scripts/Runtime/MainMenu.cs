@@ -10,6 +10,8 @@ public sealed class MainMenu : MonoBehaviour
     private const string ShootingScene = "Assets/Nikke/TestScenes/Blacksmith Arena.unity";
     private const string VolumeKey = "Nikke.MasterVolume";
     private const string FullscreenKey = "Nikke.Fullscreen";
+    private const string DisclaimerAcceptedKey = "Nikke.DisclaimerAccepted";
+    private const int DisclaimerVersion = 2;
 
     private VisualElement actions;
     private VisualElement options;
@@ -17,6 +19,8 @@ public sealed class MainMenu : MonoBehaviour
     private Slider volume;
     private Label volumeValue;
     private Label status;
+
+    private static bool DisclaimerAccepted => PlayerPrefs.GetInt(DisclaimerAcceptedKey, 0) >= DisclaimerVersion;
 
     private void Start()
     {
@@ -58,12 +62,43 @@ public sealed class MainMenu : MonoBehaviour
         optionsButton.clicked += ShowOptions;
         root.Q<Button>("back").clicked += CloseOptions;
         root.Q<Button>("quit").clicked += Quit;
+        root.Q<Button>("creator-link").clicked += () => Application.OpenURL("https://github.com/BlueWhaale");
         options.RegisterCallback<NavigationCancelEvent>(evt =>
         {
             CloseOptions();
             evt.StopPropagation();
         });
-        movementButton.Focus();
+        var menu = root.Q("main-menu");
+        var disclaimer = root.Q("disclaimer");
+        var confirmation = root.Q<Toggle>("disclaimer-confirm");
+        var continueButton = root.Q<Button>("disclaimer-continue");
+
+        void EnterMenu()
+        {
+            disclaimer.AddToClassList("hidden");
+            menu.RemoveFromClassList("hidden");
+            movementButton.Focus();
+        }
+
+        if (DisclaimerAccepted)
+        {
+            EnterMenu();
+            return;
+        }
+
+        confirmation.SetValueWithoutNotify(false);
+        continueButton.SetEnabled(false);
+        confirmation.RegisterValueChangedCallback(evt => continueButton.SetEnabled(evt.newValue));
+        continueButton.clicked += () =>
+        {
+            if (!confirmation.value)
+                return;
+
+            PlayerPrefs.SetInt(DisclaimerAcceptedKey, DisclaimerVersion);
+            PlayerPrefs.Save();
+            EnterMenu();
+        };
+        confirmation.Focus();
     }
 
     private void ShowOptions()
@@ -88,6 +123,9 @@ public sealed class MainMenu : MonoBehaviour
 
     private void OpenScene(string scene)
     {
+        if (!DisclaimerAccepted)
+            return;
+
         int buildIndex = SceneUtility.GetBuildIndexByScenePath(scene);
         if (buildIndex < 0)
         {
