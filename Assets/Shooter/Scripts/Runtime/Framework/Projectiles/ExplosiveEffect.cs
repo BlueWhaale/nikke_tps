@@ -70,7 +70,7 @@ namespace Blocks.Gameplay.Shooter
 
         public void OnLaunch()
         {
-            m_EndOfLife = Time.realtimeSinceStartup + fuseTime;
+            m_EndOfLife = Time.time + fuseTime;
             m_HasExploded = false;
             EnableColliders(true);
         }
@@ -79,7 +79,7 @@ namespace Blocks.Gameplay.Shooter
         {
             if (m_HasExploded) return;
 
-            if (explodeOnTimeout && Time.realtimeSinceStartup > m_EndOfLife)
+            if (explodeOnTimeout && Time.time > m_EndOfLife)
             {
                 Explode(transform.position);
             }

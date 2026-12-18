@@ -36,14 +36,13 @@ namespace Blocks.Gameplay.Core
             }
 
             s_Instance = this;
-            DontDestroyOnLoad(gameObject);
 
             m_SoundSystem = new SoundSystem();
             m_SoundMute = false;
             var audioListener = FindAnyObjectByType<AudioListener>();
             if (audioListener != null)
             {
-                m_SoundGameObjects = new SoundGameObjectPool("SoundSystemSources", maxSoundGameObjects, soundGameObjectPrefab);
+                m_SoundGameObjects = new SoundGameObjectPool("SoundSystemSources", maxSoundGameObjects, soundGameObjectPrefab, transform);
                 m_SoundSystem.Init(audioListener.transform, maxSoundEmitters, m_SoundGameObjects, unityAudioMixer);
             }
             else
@@ -59,6 +58,12 @@ namespace Blocks.Gameplay.Core
                     Debug.LogWarning("[CoreDirector] No CinemachineImpulseSource found. Camera shake will not work. Add a CinemachineImpulseSource component to the CoreDirector prefab.");
                 }
             }
+        }
+
+        private void OnDestroy()
+        {
+            if (s_Instance == this)
+                s_Instance = null;
         }
 
         private void Update()

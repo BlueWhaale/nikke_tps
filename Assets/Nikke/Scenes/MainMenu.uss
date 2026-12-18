@@ -60,19 +60,24 @@
     -unity-font-style: bold;
 }
 
-.action:hover,
-.action:focus {
+.action:focus,
+.action:active {
+    background-color: rgba(0, 0, 0, 0);
+    border-color: #696a70;
+}
+
+.action.primary:focus,
+.action.primary:active {
+    border-left-color: #f71c23;
+}
+
+.action:hover {
     background-color: rgba(255, 255, 255, 0.12);
     border-color: #b4b5bc;
 }
 
-.action.primary:hover,
-.action.primary:focus {
+.action.primary:hover {
     border-left-color: #ff4d53;
-}
-
-.action:active {
-    background-color: rgba(255, 255, 255, 0.23);
 }
 
 .secondary-actions,
@@ -104,7 +109,8 @@
     justify-content: space-between;
 }
 
-#master-volume {
+#master-volume,
+#mouse-sensitivity {
     min-height: 32px;
     margin: 0 0 10px;
 }
@@ -115,8 +121,143 @@
 }
 
 #master-volume:focus,
+#mouse-sensitivity:focus,
 #fullscreen:focus {
     background-color: #364557;
+}
+
+.options-open .title-block {
+    display: none;
+}
+
+.options-open .menu-controls {
+    width: 540px;
+    height: 100%;
+}
+
+.pause-screen {
+    background-color: rgba(8, 10, 14, 0.72);
+}
+
+.pause-screen .menu-layout {
+    top: 5%;
+    bottom: 5%;
+    align-items: center;
+}
+
+#options-panel {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    padding: 16px;
+    background-color: rgba(17, 19, 24, 0.94);
+}
+
+.options-scroll {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    margin-bottom: 10px;
+}
+
+.options-footer {
+    flex-direction: row;
+    flex-shrink: 0;
+}
+
+.options-footer > .action {
+    flex-grow: 1;
+    flex-basis: 0;
+    -unity-text-align: middle-center;
+}
+
+#return-main-menu {
+    margin-left: 8px;
+}
+
+.return-confirm-overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(8, 10, 14, 0.82);
+    color: #f3f3f4;
+}
+
+.return-confirm-card {
+    width: 440px;
+    max-width: 90%;
+    padding: 24px;
+    background-color: #17191f;
+    border-width: 1px;
+    border-color: #696a70;
+    border-top-width: 4px;
+    border-top-color: #f71c23;
+}
+
+.return-confirm-title {
+    white-space: normal;
+}
+
+.return-confirm-message {
+    margin: 0 0 20px;
+    color: #c3cbd7;
+    font-size: 18px;
+    white-space: normal;
+}
+
+.return-confirm-card .options-footer > .action {
+    height: 44px;
+    margin-bottom: 0;
+}
+
+#confirm-return {
+    margin-left: 8px;
+}
+
+.binding-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 8px 6px 0;
+}
+
+.binding-row > Label {
+    flex-grow: 1;
+    flex-shrink: 1;
+    white-space: normal;
+}
+
+.binding-row > .binding-column {
+    width: 130px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    margin: 0 0 0 8px;
+    -unity-text-align: middle-center;
+}
+
+.binding-header {
+    color: #c3cbd7;
+    font-size: 15px;
+    -unity-font-style: bold;
+}
+
+.action.binding-button {
+    height: 34px;
+    margin: 0 0 0 8px;
+    -unity-text-align: middle-center;
+    font-size: 16px;
+}
+
+.binding-status {
+    margin: 0 0 10px;
+    min-height: 24px;
+    white-space: normal;
+    color: #c3cbd7;
+    font-size: 16px;
 }
 
 .status {
@@ -155,8 +296,13 @@
     font-size: 15px;
 }
 
-.credit-link:hover,
-.credit-link:focus {
+.credit-link:focus,
+.credit-link:active {
+    background-color: rgba(0, 0, 0, 0);
+    color: #87c7f3;
+}
+
+.credit-link:hover {
     color: #d5edff;
 }
 

@@ -30,6 +30,7 @@ namespace Blocks.Gameplay.Core
         [SerializeField] private GameEvent onMenuPressed;
 
         private GameplayInputSystem_Actions m_InputActions;
+        private float m_MouseSensitivity;
 
         public bool IsCrouchHeld => isActiveAndEnabled && m_InputActions != null && m_InputActions.Player.Crouch.IsPressed();
 
@@ -47,12 +48,31 @@ namespace Blocks.Gameplay.Core
             if (m_InputActions != null)
             {
                 RegisterInputActions();
-                m_InputActions.Player.Enable();
             }
         }
 
-        private void OnEnable() => m_InputActions?.Player.Enable();
-        private void OnDisable() => m_InputActions?.Player.Disable();
+        private void OnEnable()
+        {
+            PlayerControlSettings.GameplayPauseChanged += RefreshInputState;
+            RefreshInputState();
+        }
+
+        private void OnDisable()
+        {
+            PlayerControlSettings.GameplayPauseChanged -= RefreshInputState;
+            m_InputActions?.Player.Disable();
+        }
+
+        private void RefreshInputState()
+        {
+            m_InputActions.Player.Disable();
+            if (PlayerControlSettings.GameplayPaused)
+                return;
+
+            PlayerControlSettings.LoadBindings(m_InputActions.Player.Get());
+            m_MouseSensitivity = PlayerControlSettings.MouseSensitivity;
+            m_InputActions.Player.Enable();
+        }
 
         private void OnDestroy()
         {
@@ -60,6 +80,7 @@ namespace Blocks.Gameplay.Core
             {
                 m_InputActions.Player.Disable();
                 UnregisterInputActions();
+                m_InputActions.Dispose();
             }
         }
 
@@ -112,7 +133,13 @@ namespace Blocks.Gameplay.Core
         #region Input Handlers
 
         private void HandleMove(InputAction.CallbackContext context) => onMoveInput?.Raise(context.ReadValue<Vector2>());
-        private void HandleLook(InputAction.CallbackContext context) => onLookInput?.Raise(context.ReadValue<Vector2>());
+        private void HandleLook(InputAction.CallbackContext context)
+        {
+            Vector2 look = context.ReadValue<Vector2>();
+            if (context.control?.device is Mouse)
+                look *= m_MouseSensitivity;
+            onLookInput?.Raise(look);
+        }
         private void HandleJumpPressed(InputAction.CallbackContext context) => onJumpPressed?.Raise();
         private void HandleJumpReleased(InputAction.CallbackContext context) => onJumpReleased?.Raise();
         private void HandleSprintState(InputAction.CallbackContext context) => onSprintStateChanged?.Raise(context.ReadValueAsButton());

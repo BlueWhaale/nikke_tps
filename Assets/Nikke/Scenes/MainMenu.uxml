@@ -16,14 +16,28 @@
                     </ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="options-panel" class="hidden">
-                    <ui:Label text="Options" class="section-title"/>
-                    <ui:VisualElement class="setting-heading">
-                        <ui:Label text="Master volume"/>
-                        <ui:Label name="volume-value"/>
+                    <ui:Label name="options-title" text="Options" class="section-title"/>
+                    <ui:ScrollView name="options-scroll" class="options-scroll">
+                        <ui:VisualElement class="setting-heading">
+                            <ui:Label text="Master volume"/>
+                            <ui:Label name="volume-value"/>
+                        </ui:VisualElement>
+                        <ui:Slider name="master-volume" low-value="0" high-value="1"/>
+                        <ui:Toggle name="fullscreen" text="Fullscreen"/>
+                        <ui:Label text="Controls" class="section-title"/>
+                        <ui:VisualElement class="setting-heading">
+                            <ui:Label text="Mouse sensitivity"/>
+                            <ui:Label name="sensitivity-value"/>
+                        </ui:VisualElement>
+                        <ui:Slider name="mouse-sensitivity"/>
+                        <ui:VisualElement name="binding-list"/>
+                        <ui:Button name="reset-controls" text="Reset controls to defaults" class="action"/>
+                    </ui:ScrollView>
+                    <ui:Label name="binding-status" class="binding-status" text="Select any slot to assign. Right-click an alternate to clear."/>
+                    <ui:VisualElement class="options-footer">
+                        <ui:Button name="back" text="Back" class="action"/>
+                        <ui:Button name="return-main-menu" text="Return to Main Menu" class="action hidden"/>
                     </ui:VisualElement>
-                    <ui:Slider name="master-volume" low-value="0" high-value="1"/>
-                    <ui:Toggle name="fullscreen" text="Fullscreen"/>
-                    <ui:Button name="back" text="Back" class="action"/>
                 </ui:VisualElement>
                 <ui:Label name="status" picking-mode="Ignore" class="status"/>
             </ui:VisualElement>
@@ -32,6 +46,16 @@
             <ui:Label text="made by" picking-mode="Ignore" class="credit-label"/>
             <ui:Button name="creator-link" text="@bluewhaale" class="credit-link"/>
             <ui:VisualElement picking-mode="Ignore" class="credit-whale"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="return-confirmation" class="return-confirm-overlay hidden">
+        <ui:VisualElement class="return-confirm-card">
+            <ui:Label text="Return to Main Menu?" class="section-title return-confirm-title"/>
+            <ui:Label text="Your current game session will end. Your settings will be saved." class="return-confirm-message"/>
+            <ui:VisualElement class="options-footer">
+                <ui:Button name="cancel-return" text="Cancel" class="action"/>
+                <ui:Button name="confirm-return" text="Confirm" class="action primary"/>
+            </ui:VisualElement>
         </ui:VisualElement>
     </ui:VisualElement>
     <ui:VisualElement name="disclaimer" class="disclaimer-screen">

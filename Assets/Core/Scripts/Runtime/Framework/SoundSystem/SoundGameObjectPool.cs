@@ -52,7 +52,8 @@ namespace Blocks.Gameplay.Core
         /// <param name="parentGameObjectName">Name for the parent GameObject that will hold all audio sources.</param>
         /// <param name="maxSoundGameObjects">Maximum number of SoundGameObjects to create in the pool.</param>
         /// <param name="prefab">Required prefab with audio components pre-attached (AudioSource, AudioDistortionFilter, AudioLowPassFilter, AudioHighPassFilter).</param>
-        public SoundGameObjectPool(string parentGameObjectName, int maxSoundGameObjects, GameObject prefab)
+        /// <param name="owner">The scene-owned director that manages the lifetime of the source pool.</param>
+        public SoundGameObjectPool(string parentGameObjectName, int maxSoundGameObjects, GameObject prefab, Transform owner)
         {
             if (maxSoundGameObjects <= 0)
             {
@@ -69,7 +70,7 @@ namespace Blocks.Gameplay.Core
 
             // All SoundGameObjects are instantiated under this parent.
             m_SourceHolder = new GameObject(parentGameObjectName);
-            Object.DontDestroyOnLoad(m_SourceHolder);
+            m_SourceHolder.transform.SetParent(owner, true);
 
             AvailableSoundObjectCount = maxSoundGameObjects;
             SoundGameObject lastAllocated = null;

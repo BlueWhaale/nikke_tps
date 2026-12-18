@@ -148,7 +148,7 @@ namespace Blocks.Gameplay.Shooter
                 return;
             }
 
-            if (enableBoundary && m_NextBoundaryCheck < Time.realtimeSinceStartup)
+            if (enableBoundary && m_NextBoundaryCheck < Time.time)
             {
                 var distance = Vector3.Distance(Vector3.zero, transform.position);
                 if (distance >= s_WorldBoundaryRadius)
@@ -217,12 +217,12 @@ namespace Blocks.Gameplay.Shooter
             {
                 // Distribute boundary checks across multiple frames using modulo distribution
                 s_BoundaryOffsetCount++;
-                m_NextBoundaryCheck = Time.realtimeSinceStartup +
+                m_NextBoundaryCheck = Time.time +
                                       (timeOffset * (s_BoundaryOffsetCount % k_BoundaryCheckDistributionRes));
             }
             else
             {
-                m_NextBoundaryCheck = Time.realtimeSinceStartup + timeOffset;
+                m_NextBoundaryCheck = Time.time + timeOffset;
             }
         }
 

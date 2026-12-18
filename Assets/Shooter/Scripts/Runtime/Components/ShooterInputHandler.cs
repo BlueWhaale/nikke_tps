@@ -42,7 +42,6 @@ namespace Blocks.Gameplay.Shooter
         private void Start()
         {
             RegisterInputActions();
-            m_InputActions.Player.Enable();
 
         }
 
@@ -50,23 +49,30 @@ namespace Blocks.Gameplay.Shooter
         {
             m_InputActions.Player.Disable();
             UnregisterInputActions();
+            m_InputActions.Dispose();
 
         }
 
         private void OnEnable()
         {
-            if (m_InputActions != null)
-            {
-                m_InputActions.Player.Enable();
-            }
+            PlayerControlSettings.GameplayPauseChanged += RefreshInputState;
+            RefreshInputState();
         }
 
         private void OnDisable()
         {
-            if (m_InputActions != null)
-            {
-                m_InputActions.Player.Disable();
-            }
+            PlayerControlSettings.GameplayPauseChanged -= RefreshInputState;
+            m_InputActions?.Player.Disable();
+        }
+
+        private void RefreshInputState()
+        {
+            m_InputActions.Player.Disable();
+            if (PlayerControlSettings.GameplayPaused)
+                return;
+
+            PlayerControlSettings.LoadBindings(m_InputActions.Player.Get());
+            m_InputActions.Player.Enable();
         }
 
         #endregion
