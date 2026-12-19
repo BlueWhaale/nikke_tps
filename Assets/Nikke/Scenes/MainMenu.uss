@@ -117,12 +117,18 @@
 
 #fullscreen {
     min-height: 32px;
+    margin: 0 0 8px;
+}
+
+#window-resolution {
+    min-height: 32px;
     margin: 0 0 16px;
 }
 
 #master-volume:focus,
 #mouse-sensitivity:focus,
-#fullscreen:focus {
+#fullscreen:focus,
+#window-resolution:focus {
     background-color: #364557;
 }
 

@@ -24,6 +24,7 @@
                         </ui:VisualElement>
                         <ui:Slider name="master-volume" low-value="0" high-value="1"/>
                         <ui:Toggle name="fullscreen" text="Fullscreen"/>
+                        <ui:DropdownField name="window-resolution" label="Window resolution"/>
                         <ui:Label text="Controls" class="section-title"/>
                         <ui:VisualElement class="setting-heading">
                             <ui:Label text="Mouse sensitivity"/>

@@ -1,4 +1,5 @@
 using Blocks.Gameplay.Core;
+using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -15,8 +16,16 @@ public sealed class MainMenu : MonoBehaviour
     private const string ShootingScene = "Assets/Nikke/TestScenes/Blacksmith Arena.unity";
     private const string VolumeKey = "Nikke.MasterVolume";
     private const string FullscreenKey = "Nikke.Fullscreen";
+    private const string WindowWidthKey = "Nikke.WindowWidth";
+    private const string WindowHeightKey = "Nikke.WindowHeight";
     private const string DisclaimerAcceptedKey = "Nikke.DisclaimerAccepted";
     private const int DisclaimerVersion = 2;
+
+    private static readonly Vector2Int[] WindowResolutions =
+    {
+        new(960, 540), new(1024, 768), new(1280, 720), new(1366, 768),
+        new(1600, 900), new(1920, 1080), new(2560, 1440), new(3840, 2160)
+    };
 
     [SerializeField] private bool inGame;
 
@@ -26,6 +35,9 @@ public sealed class MainMenu : MonoBehaviour
     private VisualElement bindingList;
     private Slider volume;
     private Toggle fullscreen;
+    private DropdownField windowResolution;
+    private List<Vector2Int> availableWindowResolutions;
+    private Vector2Int displayedWindowResolution;
     private Label volumeValue;
     private Label status;
     private Slider sensitivity;
@@ -50,8 +62,31 @@ public sealed class MainMenu : MonoBehaviour
     private static void InitializeFullscreen()
     {
         bool isFullscreen = PlayerPrefs.GetInt(FullscreenKey, 1) != 0;
-        if (Screen.fullScreen != isFullscreen)
-            Screen.fullScreen = isFullscreen;
+        if (!isFullscreen || !Screen.fullScreen)
+            SetFullscreen(isFullscreen);
+    }
+
+    private static Vector2Int GetSavedWindowResolution()
+    {
+        RectInt workArea = Screen.mainWindowDisplayInfo.workArea;
+        Vector2Int maximum = new(Mathf.Max(1, workArea.width), Mathf.Max(1, workArea.height));
+        return new Vector2Int(
+            Mathf.Clamp(PlayerPrefs.GetInt(WindowWidthKey, 1280), 1, maximum.x),
+            Mathf.Clamp(PlayerPrefs.GetInt(WindowHeightKey, 720), 1, maximum.y));
+    }
+
+    private static void SetFullscreen(bool enabled)
+    {
+        if (enabled)
+        {
+            var display = Screen.mainWindowDisplayInfo;
+            Screen.SetResolution(display.width, display.height, FullScreenMode.FullScreenWindow);
+        }
+        else
+        {
+            Vector2Int size = GetSavedWindowResolution();
+            Screen.SetResolution(size.x, size.y, FullScreenMode.Windowed);
+        }
     }
 
     private void Start()
@@ -78,12 +113,13 @@ public sealed class MainMenu : MonoBehaviour
         volumeValue = root.Q<Label>("volume-value");
         status = root.Q<Label>("status");
         fullscreen = root.Q<Toggle>("fullscreen");
+        windowResolution = root.Q<DropdownField>("window-resolution");
         InitializeControls(root);
 
         AudioListener.volume = Mathf.Clamp01(PlayerPrefs.GetFloat(VolumeKey, 1f));
         volume.SetValueWithoutNotify(AudioListener.volume);
         UpdateVolumeLabel(AudioListener.volume);
-        fullscreen.SetValueWithoutNotify(Screen.fullScreen);
+        RefreshDisplaySettings();
         volume.RegisterValueChangedCallback(evt =>
         {
             AudioListener.volume = evt.newValue;
@@ -92,8 +128,13 @@ public sealed class MainMenu : MonoBehaviour
         });
         fullscreen.RegisterValueChangedCallback(evt =>
         {
-            Screen.fullScreen = evt.newValue;
+            SetFullscreen(evt.newValue);
             PlayerPrefs.SetInt(FullscreenKey, evt.newValue ? 1 : 0);
+        });
+        windowResolution.RegisterValueChangedCallback(evt =>
+        {
+            Vector2Int size = availableWindowResolutions[windowResolution.index];
+            Screen.SetResolution(size.x, size.y, FullScreenMode.Windowed);
         });
 
         root.Q<Button>("back").clicked += CloseOptions;
@@ -190,8 +231,8 @@ public sealed class MainMenu : MonoBehaviour
 
     private void Update()
     {
-        if (fullscreen != null && fullscreen.value != Screen.fullScreen)
-            fullscreen.SetValueWithoutNotify(Screen.fullScreen);
+        if (fullscreen != null)
+            RefreshDisplaySettings();
 
         if (!inGame || pauseActions == null || returningToMainMenu || rebind != null || Time.frameCount == ignoreMenuInputFrame)
             return;
@@ -206,6 +247,40 @@ public sealed class MainMenu : MonoBehaviour
         {
             PauseGame();
         }
+    }
+
+    private void RefreshDisplaySettings()
+    {
+        bool isFullscreen = Screen.fullScreen;
+        fullscreen.SetValueWithoutNotify(isFullscreen);
+        windowResolution.SetEnabled(!isFullscreen);
+
+        Vector2Int size = isFullscreen
+            ? GetSavedWindowResolution()
+            : new Vector2Int(Screen.width, Screen.height);
+        if (size == displayedWindowResolution)
+            return;
+
+        if (!isFullscreen)
+        {
+            PlayerPrefs.SetInt(WindowWidthKey, size.x);
+            PlayerPrefs.SetInt(WindowHeightKey, size.y);
+        }
+
+        // Include the actual size when the player resizes the window manually.
+        RectInt workArea = Screen.mainWindowDisplayInfo.workArea;
+        availableWindowResolutions = WindowResolutions
+            .Where(resolution => resolution.x <= workArea.width && resolution.y <= workArea.height)
+            .Append(size)
+            .Distinct()
+            .OrderBy(resolution => resolution.x)
+            .ThenBy(resolution => resolution.y)
+            .ToList();
+        windowResolution.choices = availableWindowResolutions
+            .Select(resolution => $"{resolution.x} × {resolution.y}")
+            .ToList();
+        displayedWindowResolution = size;
+        windowResolution.SetValueWithoutNotify(windowResolution.choices[availableWindowResolutions.IndexOf(size)]);
     }
 
     private void PauseGame()
