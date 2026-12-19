@@ -25,6 +25,7 @@ public sealed class MainMenu : MonoBehaviour
     private VisualElement menuLayout;
     private VisualElement bindingList;
     private Slider volume;
+    private Toggle fullscreen;
     private Label volumeValue;
     private Label status;
     private Slider sensitivity;
@@ -44,6 +45,14 @@ public sealed class MainMenu : MonoBehaviour
 
     private static bool DisclaimerAccepted => PlayerPrefs.GetInt(DisclaimerAcceptedKey, 0) >= DisclaimerVersion;
     private bool IsReturnConfirmationOpen => returnConfirmation != null && !returnConfirmation.ClassListContains("hidden");
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void InitializeFullscreen()
+    {
+        bool isFullscreen = PlayerPrefs.GetInt(FullscreenKey, 1) != 0;
+        if (Screen.fullScreen != isFullscreen)
+            Screen.fullScreen = isFullscreen;
+    }
 
     private void Start()
     {
@@ -68,17 +77,13 @@ public sealed class MainMenu : MonoBehaviour
         volume = root.Q<Slider>("master-volume");
         volumeValue = root.Q<Label>("volume-value");
         status = root.Q<Label>("status");
-        var fullscreen = root.Q<Toggle>("fullscreen");
+        fullscreen = root.Q<Toggle>("fullscreen");
         InitializeControls(root);
 
         AudioListener.volume = Mathf.Clamp01(PlayerPrefs.GetFloat(VolumeKey, 1f));
-        bool isFullscreen = PlayerPrefs.GetInt(FullscreenKey, Screen.fullScreen ? 1 : 0) != 0;
-        if (Screen.fullScreen != isFullscreen)
-            Screen.fullScreen = isFullscreen;
-
         volume.SetValueWithoutNotify(AudioListener.volume);
         UpdateVolumeLabel(AudioListener.volume);
-        fullscreen.SetValueWithoutNotify(isFullscreen);
+        fullscreen.SetValueWithoutNotify(Screen.fullScreen);
         volume.RegisterValueChangedCallback(evt =>
         {
             AudioListener.volume = evt.newValue;
@@ -185,6 +190,9 @@ public sealed class MainMenu : MonoBehaviour
 
     private void Update()
     {
+        if (fullscreen != null && fullscreen.value != Screen.fullScreen)
+            fullscreen.SetValueWithoutNotify(Screen.fullScreen);
+
         if (!inGame || pauseActions == null || returningToMainMenu || rebind != null || Time.frameCount == ignoreMenuInputFrame)
             return;
 
