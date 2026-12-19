@@ -4121,6 +4121,28 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e8e4642344dbfef4590d82b92afdfe0f, type: 3}
   m_PrefabInstance: {fileID: 964817374}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &964817378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 964817376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 644545d193474bbc8a0075b1db54ac14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.RaptureHitProcessor
+  health: {fileID: 0}
+  coreCollider: {fileID: 1967436496}
+  additionalCoreColliders: []
+  shieldCollider: {fileID: 0}
+  shieldHealth: 100
+  coreMultiplier: 2
+  criticalChance: 0.15
+  criticalMultiplier: 1.5
+  immune: 0
+  damageFont: {fileID: 12800000, guid: 459af166dfdbc504e840314a45220007, type: 3}
 --- !u!54 &964817379
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -4148,28 +4170,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &964817378
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 964817376}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 644545d193474bbc8a0075b1db54ac14, type: 3}
-  m_Name:
-  m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.RaptureHitProcessor
-  health: {fileID: 0}
-  coreCollider: {fileID: 1967436496}
-  additionalCoreColliders: []
-  shieldCollider: {fileID: 0}
-  shieldHealth: 100
-  coreMultiplier: 2
-  criticalChance: 0.15
-  criticalMultiplier: 1.5
-  immune: 0
-  damageFont: {fileID: 12800000, guid: 459af166dfdbc504e840314a45220007, type: 3}
 --- !u!1 &975710824
 GameObject:
   m_ObjectHideFlags: 0
@@ -5879,6 +5879,1806 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 153281320130000986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 153281320130000986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 153281320130000986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 153281320130000986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 153281320130000986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 153281320130000986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 299869971386615589, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 299869971386615589, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 299869971386615589, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 299869971386615589, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 299869971386615589, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 299869971386615589, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 338319564727664758, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 338319564727664758, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 338319564727664758, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 338319564727664758, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 338319564727664758, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 338319564727664758, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 383712038841815245, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 383712038841815245, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 383712038841815245, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 383712038841815245, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 383712038841815245, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 383712038841815245, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 406704720019096985, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 406704720019096985, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 406704720019096985, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 406704720019096985, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 406704720019096985, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 406704720019096985, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 520799074246899326, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 520799074246899326, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 520799074246899326, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 520799074246899326, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 520799074246899326, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 520799074246899326, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 606793537737570937, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 606793537737570937, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 606793537737570937, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 606793537737570937, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 606793537737570937, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 606793537737570937, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 644605318247844984, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 644605318247844984, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 644605318247844984, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 644605318247844984, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 644605318247844984, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 644605318247844984, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 678524819498469782, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 678524819498469782, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 678524819498469782, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 678524819498469782, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 678524819498469782, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 678524819498469782, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 706324262911806753, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 706324262911806753, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 706324262911806753, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 706324262911806753, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 706324262911806753, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 706324262911806753, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 759228883846336480, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 759228883846336480, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 759228883846336480, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 759228883846336480, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 759228883846336480, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 759228883846336480, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100243614438316556, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100243614438316556, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100243614438316556, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100243614438316556, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100243614438316556, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100243614438316556, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1183883566858163969, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1183883566858163969, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1183883566858163969, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1183883566858163969, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1183883566858163969, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1183883566858163969, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1184078606644431831, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1184078606644431831, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1184078606644431831, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1184078606644431831, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1184078606644431831, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1184078606644431831, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1321709066526569661, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1321709066526569661, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1321709066526569661, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1321709066526569661, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1321709066526569661, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1321709066526569661, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1341747581589293255, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1341747581589293255, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1341747581589293255, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1341747581589293255, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1341747581589293255, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1341747581589293255, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434824225743952083, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434824225743952083, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434824225743952083, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434824225743952083, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434824225743952083, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434824225743952083, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1503209322059337129, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1503209322059337129, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1503209322059337129, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1503209322059337129, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1503209322059337129, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1503209322059337129, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1526955261228187798, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1526955261228187798, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1526955261228187798, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1526955261228187798, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1526955261228187798, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1526955261228187798, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1613754639957261024, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1613754639957261024, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1613754639957261024, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1613754639957261024, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1613754639957261024, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1613754639957261024, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1707188380867331936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1707188380867331936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1707188380867331936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1707188380867331936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1707188380867331936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1707188380867331936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1899662149731169734, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1899662149731169734, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1899662149731169734, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1899662149731169734, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1899662149731169734, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1899662149731169734, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943425652825965316, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943425652825965316, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943425652825965316, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943425652825965316, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943425652825965316, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943425652825965316, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2109249647659915903, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2109249647659915903, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2109249647659915903, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2109249647659915903, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2109249647659915903, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2109249647659915903, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2124987847141570936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2124987847141570936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2124987847141570936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2124987847141570936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2124987847141570936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2124987847141570936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2147380579443580992, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2147380579443580992, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2147380579443580992, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2147380579443580992, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2147380579443580992, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2147380579443580992, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2394148737042183685, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2394148737042183685, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2394148737042183685, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2394148737042183685, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2394148737042183685, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2394148737042183685, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426283693346873905, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426283693346873905, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426283693346873905, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426283693346873905, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426283693346873905, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2426283693346873905, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2430485847316983532, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2430485847316983532, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2430485847316983532, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2430485847316983532, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2430485847316983532, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2430485847316983532, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2517515421157272529, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2517515421157272529, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2517515421157272529, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2517515421157272529, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2517515421157272529, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2517515421157272529, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547380127602281428, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547380127602281428, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547380127602281428, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547380127602281428, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547380127602281428, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547380127602281428, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547445239389434697, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547445239389434697, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547445239389434697, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547445239389434697, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547445239389434697, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2547445239389434697, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2652086061220379786, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2652086061220379786, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2652086061220379786, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2652086061220379786, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2652086061220379786, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2652086061220379786, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2737040248380886176, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2737040248380886176, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2737040248380886176, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2737040248380886176, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2737040248380886176, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2737040248380886176, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2765809489375990381, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2765809489375990381, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2765809489375990381, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2765809489375990381, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2765809489375990381, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2765809489375990381, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2770803594599385959, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2770803594599385959, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2770803594599385959, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2770803594599385959, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2770803594599385959, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2770803594599385959, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2799566366280162330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2799566366280162330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2799566366280162330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2799566366280162330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2799566366280162330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2799566366280162330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2819684345564109823, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2819684345564109823, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2819684345564109823, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2819684345564109823, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2819684345564109823, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2819684345564109823, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2973190692992447263, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2973190692992447263, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2973190692992447263, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2973190692992447263, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2973190692992447263, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2973190692992447263, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2996533077422584427, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 2996533077422584427, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2996533077422584427, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2996533077422584427, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2996533077422584427, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2996533077422584427, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3035352212384073361, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3035352212384073361, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3035352212384073361, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3035352212384073361, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3035352212384073361, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3035352212384073361, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3072740303784178768, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3072740303784178768, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3072740303784178768, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3072740303784178768, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3072740303784178768, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3072740303784178768, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3164811251864829324, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3164811251864829324, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3164811251864829324, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3164811251864829324, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3164811251864829324, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3164811251864829324, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3300606125948236719, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3300606125948236719, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3300606125948236719, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3300606125948236719, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3300606125948236719, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3300606125948236719, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3679255218588649994, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3679255218588649994, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3679255218588649994, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3679255218588649994, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3679255218588649994, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3679255218588649994, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3790163970949691807, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3790163970949691807, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3790163970949691807, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3790163970949691807, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3790163970949691807, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3790163970949691807, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3863721051725686647, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3863721051725686647, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3863721051725686647, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3863721051725686647, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3863721051725686647, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3863721051725686647, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3903165586304844871, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3903165586304844871, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3903165586304844871, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3903165586304844871, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3903165586304844871, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3903165586304844871, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3999847746701467967, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 3999847746701467967, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3999847746701467967, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3999847746701467967, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3999847746701467967, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3999847746701467967, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4282815205766652635, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4282815205766652635, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4282815205766652635, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4282815205766652635, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4282815205766652635, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4282815205766652635, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4302211691370832746, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4302211691370832746, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4302211691370832746, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4302211691370832746, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4302211691370832746, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4302211691370832746, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425110277438030593, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425110277438030593, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425110277438030593, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425110277438030593, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425110277438030593, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4425110277438030593, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509800755711480976, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509800755711480976, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509800755711480976, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509800755711480976, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509800755711480976, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4509800755711480976, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4543971368479425411, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4543971368479425411, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4543971368479425411, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4543971368479425411, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4543971368479425411, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4543971368479425411, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4664586080158048704, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4664586080158048704, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4664586080158048704, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4664586080158048704, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4664586080158048704, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4664586080158048704, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683841583969720853, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683841583969720853, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683841583969720853, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683841583969720853, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683841583969720853, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683841583969720853, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683941377046762429, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683941377046762429, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683941377046762429, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683941377046762429, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683941377046762429, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4683941377046762429, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4843484009984852330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4843484009984852330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 4843484009984852330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4843484009984852330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4843484009984852330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4843484009984852330, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5088787554337313030, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5088787554337313030, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5088787554337313030, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5088787554337313030, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5088787554337313030, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5088787554337313030, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5114508879056111237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5114508879056111237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5114508879056111237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5114508879056111237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5114508879056111237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5114508879056111237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5209997491799171277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5209997491799171277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5209997491799171277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5209997491799171277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5209997491799171277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5209997491799171277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244203092649790085, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244203092649790085, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244203092649790085, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244203092649790085, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244203092649790085, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244203092649790085, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5279023742698172630, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5279023742698172630, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5279023742698172630, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5279023742698172630, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5279023742698172630, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5279023742698172630, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5405761122223128633, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5405761122223128633, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5405761122223128633, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5405761122223128633, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5405761122223128633, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5405761122223128633, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5592688551744660405, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5592688551744660405, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5592688551744660405, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5592688551744660405, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5592688551744660405, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5592688551744660405, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5688643750564159403, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5688643750564159403, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5688643750564159403, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5688643750564159403, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5688643750564159403, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5688643750564159403, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837139741173281645, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837139741173281645, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837139741173281645, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837139741173281645, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837139741173281645, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837139741173281645, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923066907092451281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923066907092451281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923066907092451281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923066907092451281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923066907092451281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923066907092451281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019304149209964270, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019304149209964270, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019304149209964270, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019304149209964270, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019304149209964270, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019304149209964270, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6114458315213795687, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6114458315213795687, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6114458315213795687, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6114458315213795687, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6114458315213795687, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6114458315213795687, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159032279102342620, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159032279102342620, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159032279102342620, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159032279102342620, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159032279102342620, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159032279102342620, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6164734807878482664, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6164734807878482664, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6164734807878482664, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6164734807878482664, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6164734807878482664, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6164734807878482664, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6174817520726991455, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6174817520726991455, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6174817520726991455, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6174817520726991455, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6174817520726991455, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6174817520726991455, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6231949093312937555, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6231949093312937555, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6231949093312937555, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6231949093312937555, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6231949093312937555, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6231949093312937555, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6272555210363140277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6272555210363140277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6272555210363140277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6272555210363140277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6272555210363140277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6272555210363140277, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6311870268856191190, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -5919,9 +7719,1089 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6384287589507410331, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6384287589507410331, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6384287589507410331, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6384287589507410331, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6384287589507410331, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6384287589507410331, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6463243255226008941, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6463243255226008941, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6463243255226008941, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6463243255226008941, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6463243255226008941, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6463243255226008941, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6569603296670399367, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6569603296670399367, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6569603296670399367, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6569603296670399367, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6569603296670399367, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6569603296670399367, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6579664702065853964, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6579664702065853964, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6579664702065853964, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6579664702065853964, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6579664702065853964, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6579664702065853964, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652161624850202086, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652161624850202086, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652161624850202086, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652161624850202086, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652161624850202086, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652161624850202086, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773896153804889752, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773896153804889752, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773896153804889752, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773896153804889752, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773896153804889752, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6773896153804889752, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6879546022702500237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6879546022702500237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6879546022702500237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6879546022702500237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6879546022702500237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6879546022702500237, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6887181842628950076, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6887181842628950076, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6887181842628950076, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6887181842628950076, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6887181842628950076, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6887181842628950076, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6956103425701329998, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6956103425701329998, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6956103425701329998, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6956103425701329998, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6956103425701329998, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6956103425701329998, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6977402446522376806, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 6977402446522376806, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 6977402446522376806, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6977402446522376806, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6977402446522376806, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6977402446522376806, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7016374414559142888, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7016374414559142888, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7016374414559142888, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7016374414559142888, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7016374414559142888, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7016374414559142888, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7034997940054822639, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7034997940054822639, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7034997940054822639, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7034997940054822639, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7034997940054822639, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7034997940054822639, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7074330207193145986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7074330207193145986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7074330207193145986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7074330207193145986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7074330207193145986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7074330207193145986, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7308112315622310948, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7308112315622310948, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7308112315622310948, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7308112315622310948, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7308112315622310948, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7308112315622310948, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7328010035238054533, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7328010035238054533, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7328010035238054533, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7328010035238054533, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7328010035238054533, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7328010035238054533, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369452429595932035, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369452429595932035, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369452429595932035, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369452429595932035, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369452429595932035, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369452429595932035, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369903733056054348, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369903733056054348, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369903733056054348, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369903733056054348, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369903733056054348, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7369903733056054348, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7416268304015812339, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7416268304015812339, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7416268304015812339, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7416268304015812339, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7416268304015812339, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7416268304015812339, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7430968507832244094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7430968507832244094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7430968507832244094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7430968507832244094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7430968507832244094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7430968507832244094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7512121621939027133, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
       propertyPath: m_Name
       value: Player_Rapi
+      objectReference: {fileID: 0}
+    - target: {fileID: 7537109894687590383, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7537109894687590383, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7537109894687590383, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7537109894687590383, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7537109894687590383, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7537109894687590383, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545783553900896253, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545783553900896253, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545783553900896253, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545783553900896253, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545783553900896253, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545783553900896253, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7586054547251990469, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7586054547251990469, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7586054547251990469, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7586054547251990469, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7586054547251990469, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7586054547251990469, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7711182995902645093, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7711182995902645093, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7711182995902645093, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7711182995902645093, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7711182995902645093, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7711182995902645093, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840539777139235295, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840539777139235295, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840539777139235295, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840539777139235295, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840539777139235295, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840539777139235295, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7858017566964749410, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7858017566964749410, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7858017566964749410, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7858017566964749410, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7858017566964749410, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7858017566964749410, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7888677439570675359, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7888677439570675359, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7888677439570675359, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7888677439570675359, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7888677439570675359, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7888677439570675359, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7898556558220981332, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7898556558220981332, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7898556558220981332, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7898556558220981332, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7898556558220981332, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7898556558220981332, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7918438177543733094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7918438177543733094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7918438177543733094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7918438177543733094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7918438177543733094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7918438177543733094, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7937789360418407118, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 7937789360418407118, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 7937789360418407118, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7937789360418407118, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7937789360418407118, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7937789360418407118, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8201359873053457281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8201359873053457281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8201359873053457281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8201359873053457281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8201359873053457281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8201359873053457281, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266237959010632796, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266237959010632796, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266237959010632796, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266237959010632796, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266237959010632796, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266237959010632796, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8284804887850276235, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8284804887850276235, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8284804887850276235, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8284804887850276235, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8284804887850276235, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8284804887850276235, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8501647395892341264, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8501647395892341264, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8501647395892341264, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8501647395892341264, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8501647395892341264, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8501647395892341264, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550148073676135789, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550148073676135789, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550148073676135789, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550148073676135789, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550148073676135789, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550148073676135789, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558701270720403667, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558701270720403667, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558701270720403667, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558701270720403667, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558701270720403667, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558701270720403667, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8627468195210751345, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8627468195210751345, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8627468195210751345, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8627468195210751345, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8627468195210751345, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8627468195210751345, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8692316752450450740, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8692316752450450740, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8692316752450450740, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8692316752450450740, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8692316752450450740, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8692316752450450740, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8721508250556230780, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8721508250556230780, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8721508250556230780, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8721508250556230780, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8721508250556230780, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8721508250556230780, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8757369203026759988, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8757369203026759988, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8757369203026759988, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8757369203026759988, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8757369203026759988, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8757369203026759988, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8871799326151758081, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8871799326151758081, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8871799326151758081, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8871799326151758081, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8871799326151758081, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8871799326151758081, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908327815777114488, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908327815777114488, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908327815777114488, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908327815777114488, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908327815777114488, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908327815777114488, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8984207339593808050, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8984207339593808050, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8984207339593808050, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8984207339593808050, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8984207339593808050, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8984207339593808050, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8985123481581295810, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8985123481581295810, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 8985123481581295810, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8985123481581295810, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8985123481581295810, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8985123481581295810, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085149469995681936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085149469995681936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085149469995681936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085149469995681936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085149469995681936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085149469995681936, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179548098033923066, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_pitch
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179548098033923066, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_jointRadius
+      value: 0.10897435
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179548098033923066, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_anglelimitType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179548098033923066, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179548098033923066, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179548098033923066, guid: 4e12795519db7dd498f9b6b3b1915623, type: 3}
+      propertyPath: m_limitSpaceOffset.y
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6263,7 +9143,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 644545d193474bbc8a0075b1db54ac14, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Blocks.Gameplay.Shooter::Blocks.Gameplay.Shooter.RaptureHitProcessor
   health: {fileID: 0}
   coreCollider: {fileID: 2122078820}

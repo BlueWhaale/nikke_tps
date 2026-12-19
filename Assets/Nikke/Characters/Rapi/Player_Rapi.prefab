@@ -176,9 +176,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &76059027160001206
 GameObject:
@@ -297,9 +297,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &132814071341694036
 GameObject:
@@ -572,9 +572,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &327925079231885643
 GameObject:
@@ -658,9 +658,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &332600588631401780
 GameObject:
@@ -775,9 +775,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &385394502127298694
 GameObject:
@@ -861,9 +861,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &390729858374068317
 GameObject:
@@ -1054,9 +1054,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &493728481176913597
 GameObject:
@@ -1398,9 +1398,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &620036656341312730
 GameObject:
@@ -1642,9 +1642,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &662868092515885294
 GameObject:
@@ -1696,9 +1696,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &681882469489417552
 GameObject:
@@ -2667,9 +2667,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1039090314073809446
 GameObject:
@@ -2785,9 +2785,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1076902456949784248
 GameObject:
@@ -2935,9 +2935,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1181925898626400983
 GameObject:
@@ -2989,9 +2989,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1234843285833920376
 GameObject:
@@ -3170,9 +3170,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1282230930067486259
 GameObject:
@@ -3304,9 +3304,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1294408765355402695
 GameObject:
@@ -3886,9 +3886,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1521251787508108246
 GameObject:
@@ -4507,7 +4507,7 @@ MonoBehaviour:
       - {fileID: 8284804887850276235}
       - {fileID: 7545783553900896253}
       - {fileID: 299869971386615589}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: backhair1
       ColliderGroups: []
       Joints:
@@ -4526,7 +4526,7 @@ MonoBehaviour:
       - {fileID: 3300606125948236719}
       - {fileID: 1707188380867331936}
       - {fileID: 6019304149209964270}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: backhair2
       ColliderGroups: []
       Joints:
@@ -4545,7 +4545,7 @@ MonoBehaviour:
       - {fileID: 2426283693346873905}
       - {fileID: 3863721051725686647}
       - {fileID: 2430485847316983532}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: backhair3
       ColliderGroups: []
       Joints:
@@ -4564,7 +4564,7 @@ MonoBehaviour:
       - {fileID: 7711182995902645093}
       - {fileID: 4664586080158048704}
       - {fileID: 1943425652825965316}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: backhair4
       ColliderGroups: []
       Joints:
@@ -4583,7 +4583,7 @@ MonoBehaviour:
       - {fileID: 5688643750564159403}
       - {fileID: 4543971368479425411}
       - {fileID: 2996533077422584427}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: backhair5
       ColliderGroups: []
       Joints:
@@ -4602,7 +4602,7 @@ MonoBehaviour:
       - {fileID: 5279023742698172630}
       - {fileID: 7430968507832244094}
       - {fileID: 8721508250556230780}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: backhair6
       ColliderGroups: []
       Joints:
@@ -4621,7 +4621,7 @@ MonoBehaviour:
       - {fileID: 2147380579443580992}
       - {fileID: 4509800755711480976}
       - {fileID: 5114508879056111237}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: backhair7
       ColliderGroups: []
       Joints:
@@ -4640,7 +4640,7 @@ MonoBehaviour:
       - {fileID: 383712038841815245}
       - {fileID: 406704720019096985}
       - {fileID: 2394148737042183685}
-      Center: {fileID: 0}
+      Center: {fileID: 5942091443490368258}
     - Name: belt
       ColliderGroups: []
       Joints:
@@ -4996,9 +4996,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1738561050061550529
 GameObject:
@@ -5050,9 +5050,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1746951179358774406
 GameObject:
@@ -5425,9 +5425,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1843448745974848012
 GameObject:
@@ -5542,9 +5542,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1896864838015797559
 GameObject:
@@ -5628,9 +5628,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1934047414084035478
 GameObject:
@@ -5682,9 +5682,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1950080611127407816
 GameObject:
@@ -5831,9 +5831,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &1987583261230896180
 GameObject:
@@ -6010,9 +6010,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2067283649241718381
 GameObject:
@@ -6443,9 +6443,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2153093496071530608
 GameObject:
@@ -6561,9 +6561,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2197542833147186966
 GameObject:
@@ -6741,9 +6741,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2244499760408540036
 GameObject:
@@ -7020,9 +7020,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2400570593606405840
 GameObject:
@@ -7445,9 +7445,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2520086892622220032
 GameObject:
@@ -7659,9 +7659,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2639073863114358322
 GameObject:
@@ -7713,9 +7713,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2648744437449641585
 GameObject:
@@ -7767,9 +7767,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2653554732052037938
 GameObject:
@@ -8049,9 +8049,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2722908672782009746
 GameObject:
@@ -8448,9 +8448,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &2934777189723297473
 GameObject:
@@ -8693,9 +8693,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3034742982567037154
 GameObject:
@@ -8939,9 +8939,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3158728831876314777
 GameObject:
@@ -9120,9 +9120,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3191198186619060269
 GameObject:
@@ -9238,9 +9238,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3233957022715298584
 GameObject:
@@ -9444,9 +9444,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3288846387125336840
 GameObject:
@@ -9860,9 +9860,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3427711984117564335
 GameObject:
@@ -9978,9 +9978,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3443314535717571885
 GameObject:
@@ -10317,9 +10317,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3599895576469651460
 GameObject:
@@ -10402,9 +10402,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3604481142171287196
 GameObject:
@@ -10488,9 +10488,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3621866648900347101
 GameObject:
@@ -10638,9 +10638,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3711958551680184246
 GameObject:
@@ -10914,9 +10914,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3837502713166463270
 GameObject:
@@ -11286,9 +11286,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &3939358596658401079
 GameObject:
@@ -12029,9 +12029,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4274923505018057848
 GameObject:
@@ -12476,9 +12476,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4394351350546768929
 GameObject:
@@ -12561,9 +12561,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4402534822459757181
 GameObject:
@@ -12678,9 +12678,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4429699699638448973
 GameObject:
@@ -12732,9 +12732,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4439908664165887431
 GameObject:
@@ -12849,9 +12849,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4479750914572263322
 GameObject:
@@ -12903,9 +12903,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4479899846644868044
 GameObject:
@@ -13052,9 +13052,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4517783865928647516
 GameObject:
@@ -13328,9 +13328,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4650383803046678062
 GameObject:
@@ -13852,9 +13852,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4891715025991713896
 GameObject:
@@ -14151,9 +14151,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &4949579021062754220
 GameObject:
@@ -14409,9 +14409,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5033752023783663459
 GameObject:
@@ -14677,9 +14677,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5245645939629473828
 GameObject:
@@ -14879,9 +14879,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5292175706800461238
 GameObject:
@@ -14964,9 +14964,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5304162156844146373
 GameObject:
@@ -15677,9 +15677,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5530652760787177834
 GameObject:
@@ -15731,9 +15731,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5535483783167975658
 GameObject:
@@ -15785,9 +15785,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5544344511647323651
 GameObject:
@@ -15903,9 +15903,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5565269422401260390
 GameObject:
@@ -16103,9 +16103,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5706043343345016551
 GameObject:
@@ -16189,9 +16189,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5712647712489030229
 GameObject:
@@ -16243,9 +16243,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5714853955282218105
 GameObject:
@@ -16297,9 +16297,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5730682900682042369
 GameObject:
@@ -16446,9 +16446,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5778284441528341090
 GameObject:
@@ -16593,9 +16593,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5803112700523981602
 GameObject:
@@ -16774,9 +16774,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &5897526607604803949
 GameObject:
@@ -17252,9 +17252,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6071845668839149425
 GameObject:
@@ -17402,9 +17402,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6105714582512420697
 GameObject:
@@ -17614,9 +17614,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6149654450833400659
 GameObject:
@@ -17992,9 +17992,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6301557922817307144
 GameObject:
@@ -18173,9 +18173,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6361523821745359328
 GameObject:
@@ -18486,9 +18486,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6512563212553735096
 GameObject:
@@ -18666,9 +18666,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6609663245829483092
 GameObject:
@@ -18815,9 +18815,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6663169073286162250
 GameObject:
@@ -18869,9 +18869,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6682449271470542782
 GameObject:
@@ -18954,9 +18954,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6731613514641589160
 GameObject:
@@ -19231,9 +19231,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6852700503170357680
 GameObject:
@@ -19381,9 +19381,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6931042843859583918
 GameObject:
@@ -19466,9 +19466,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6933189845579489856
 GameObject:
@@ -19552,9 +19552,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6961273358040934525
 GameObject:
@@ -19606,9 +19606,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6962886918029037411
 GameObject:
@@ -19692,9 +19692,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &6975211048144226240
 GameObject:
@@ -19808,9 +19808,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7033788487834615158
 GameObject:
@@ -19990,9 +19990,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7166724113582278797
 GameObject:
@@ -20139,9 +20139,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7254478654070746488
 GameObject:
@@ -20321,9 +20321,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7370889669464146629
 GameObject:
@@ -20438,9 +20438,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7423997950428316094
 GameObject:
@@ -20524,9 +20524,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7432685745725073509
 GameObject:
@@ -20578,9 +20578,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7466371674985284937
 GameObject:
@@ -20729,9 +20729,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7512121621939027133
 GameObject:
@@ -21317,9 +21317,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7569100946540712514
 GameObject:
@@ -21469,9 +21469,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7620559287913730220
 GameObject:
@@ -21555,9 +21555,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7674624945670806105
 GameObject:
@@ -21921,9 +21921,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &7873267109647163656
 GameObject:
@@ -22916,9 +22916,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8010371553620405363
 GameObject:
@@ -22970,9 +22970,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8010916304416438532
 GameObject:
@@ -23088,9 +23088,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8036755842962649800
 GameObject:
@@ -23427,9 +23427,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8206784729767611693
 GameObject:
@@ -23513,9 +23513,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8215059580956850850
 GameObject:
@@ -23567,9 +23567,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8232805038498485812
 GameObject:
@@ -23683,9 +23683,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8282760362312023848
 GameObject:
@@ -23801,9 +23801,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8321231430824450841
 GameObject:
@@ -24294,9 +24294,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8542689958387060001
 GameObject:
@@ -24348,9 +24348,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8551517384126666806
 GameObject:
@@ -24531,9 +24531,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8571790215987820204
 GameObject:
@@ -24743,9 +24743,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8696113556124186614
 GameObject:
@@ -24829,9 +24829,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8721272918657664888
 GameObject:
@@ -24914,9 +24914,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8763329411028946247
 GameObject:
@@ -25190,9 +25190,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8813469216761216384
 GameObject:
@@ -25522,9 +25522,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8918748364561947410
 GameObject:
@@ -25614,9 +25614,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &8985747839466168390
 GameObject:
@@ -26084,9 +26084,9 @@ MonoBehaviour:
   m_gravityDir: {x: 0, y: -1, z: 0}
   m_dragForce: 0.8
   m_jointRadius: 0.02
-  m_anglelimitType: 0
+  m_anglelimitType: 1
   m_limitSpaceOffset: {x: 0, y: 0, z: 0, w: 1}
-  m_pitch: 3.1415927
+  m_pitch: 0
   m_yaw: 0
 --- !u!1 &9164463424446426306
 GameObject:
